@@ -1,0 +1,33 @@
+{
+	"name": "transformers-chat",
+	"version": "0.4.0",
+	"description": "npx transformers-chat: runs Transformers Chat, the chat app for transformers. Same as npx @origin-corps-team/transformers-chat.",
+	"keywords": [
+		"transformers",
+		"transformers-server",
+		"llm",
+		"chat",
+		"local-ai"
+	],
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/origin-corps-team/transformers-ui.git",
+		"directory": "apps/chat/alias"
+	},
+	"homepage": "https://github.com/origin-corps-team/transformers-ui/tree/master/apps/chat#readme",
+	"bugs": "https://github.com/origin-corps-team/transformers-ui/issues",
+	"type": "module",
+	"bin": {
+		"transformers-chat": "cli.js"
+	},
+	"files": [
+		"cli.js"
+	],
+	"engines": {
+		"node": ">=20"
+	},
+	"dependencies": {
+		"@origin-corps-team/transformers-chat": "0.4.0"
+	}
+}

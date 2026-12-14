@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.svelte-kit/
+build/
+dev-dist/
+test-results/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.DS_Store

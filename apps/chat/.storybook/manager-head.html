@@ -1,0 +1,86 @@
+<!--
+	Old links keep working: stories that moved redirect to where they are now (the brand pages that became Transformers UI's
+	foundations, and the old UI section, which became Transformers UI for the library and Transformers Chat for the app), and a link
+	to a story that no longer exists opens Storybook's start page instead of the "Couldn't find story" error.
+-->
+<script>
+	(function () {
+		var match = location.search.match(/[?&]path=\/(story|docs)\/([^&]+)/);
+
+		if (!match) return;
+
+		var id = decodeURIComponent(match[2]);
+
+		// moved stories, old id: new id
+		var moved = {
+			'brand-colors-primitives--primitives': 'transformers-ui-foundations-colors--primitives',
+			'brand-logo-app-icons--splash-screens': 'transformers-chat-foundations-brand--splash-screens',
+			'brand-logo-usage--splash-screens': 'transformers-chat-foundations-brand--splash-screens',
+			'introduction-design-guidelines--docs': 'agents-design-guidelines--docs'
+		};
+
+		// renamed groups, old id prefix: new id prefix, the first that matches wins (the UI section, split in two)
+		var renamed = [
+			[
+				'ui-blocks-chat-chatscreen-chatscreenform-accessibility',
+				'transformers-chat-chat-chatform-chatscreenform-accessibility'
+			],
+			[
+				'ui-blocks-chat-chatmessagestatistics-accessibility',
+				'transformers-chat-chat-chatmessages-chatmessagestatistics-accessibility'
+			],
+			['ui-blocks-chat-chatscreen-chatattachments-', 'transformers-chat-chat-chatattachments-'],
+			['ui-blocks-chat-chatscreen-chatform-', 'transformers-chat-chat-chatform-'],
+			['ui-blocks-chat-chatscreen-chatmessages-', 'transformers-chat-chat-chatmessages-'],
+			['ui-blocks-chat-chatscreen-chattabs-', 'transformers-chat-chat-chattabs-'],
+			['ui-blocks-chat-chatscreen-', 'transformers-chat-chat-chatscreen-'],
+			['ui-blocks-content-syntaxhighlightedcode', 'transformers-ui-app-components-syntaxhighlightedcode'],
+			['ui-blocks-app-pwarefreshalert', 'transformers-chat-pwa-pwarefreshalert'],
+			['ui-blocks-app-serversplash', 'transformers-chat-servers-serversplash'],
+			['ui-blocks-app-scrollcarousel', 'transformers-chat-misc-scrollcarousel'],
+			['ui-blocks-', 'transformers-chat-'],
+			['ui-actions-actionicon', 'transformers-ui-app-components-actionicon'],
+			['ui-actions-', 'transformers-ui-components-actions-'],
+			['ui-display-', 'transformers-ui-components-display-'],
+			['ui-forms-', 'transformers-ui-components-forms-'],
+			['ui-navigation-', 'transformers-ui-components-navigation-'],
+			['ui-overlays-', 'transformers-ui-components-overlays-'],
+			['ui-foundations-brand', 'transformers-chat-foundations-brand'],
+			['ui-foundations-safe-areas', 'transformers-chat-foundations-safe-areas'],
+			['ui-foundations-', 'transformers-ui-foundations-'],
+			['ui-patterns-actionicon', 'transformers-ui-app-components-actionicon'],
+			['ui-patterns-searchinput', 'transformers-ui-app-components-searchinput'],
+			['ui-patterns-glasskey', 'transformers-chat-actions-glasskey'],
+			['ui-patterns-infobadges', 'transformers-chat-badges-infobadges'],
+			['ui-patterns-dialogconfirmation', 'transformers-chat-dialogs-dialogconfirmation'],
+			['ui-patterns-inputwithsuggestions', 'transformers-chat-forms-inputwithsuggestions'],
+			['ui-patterns-keyvaluepairs', 'transformers-chat-forms-keyvaluepairs'],
+			['ui-patterns-', 'transformers-chat-misc-']
+		];
+
+		function go(to) {
+			var url =
+				location.pathname +
+				(to ? '?path=/' + (/--docs$/.test(to) ? 'docs' : 'story') + '/' + to : '');
+
+			if (url !== location.pathname + location.search) location.replace(url);
+		}
+
+		if (moved[id]) return go(moved[id]);
+
+		for (var i = 0; i < renamed.length; i++) {
+			if (id.indexOf(renamed[i][0]) === 0)
+				return go(renamed[i][1] + id.slice(renamed[i][0].length));
+		}
+
+		// any other id: open the start page if the story is gone
+		fetch('./index.json')
+			.then(function (response) {
+				return response.json();
+			})
+			.then(function (index) {
+				if (!index.entries || !index.entries[id]) go('');
+			})
+			.catch(function () {});
+	})();
+</script>

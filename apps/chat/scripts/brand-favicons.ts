@@ -1,0 +1,27 @@
+import { FAVICON_PATHS } from '../src/lib/constants/pwa.constants';
+import { chmodSync, copyFileSync, mkdirSync } from 'node:fs';
+import { dirname, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const HERE = dirname(fileURLToPath(import.meta.url));
+const DEFAULT_OUT_DIR = resolve(HERE, '..', 'static');
+const BRAND_ASSETS = resolve(HERE, '..', '..', '..', 'lib/ui/src/lib/assets/brand');
+
+/** The web favicons drawn for the UI (lib/ui assets/brand), optically centred, keyed by the file they become. */
+export const BRAND_FAVICONS = {
+	[FAVICON_PATHS.SVG_DARK]: resolve(BRAND_ASSETS, 'favicon-dark.svg'),
+	[FAVICON_PATHS.SVG_LIGHT]: resolve(BRAND_ASSETS, 'favicon.svg')
+} as const;
+
+/**
+ * Copy the light and dark favicons into the static directory, where
+ * they are served as they are and feed the PWA asset generator.
+ */
+export function writeBrandFavicons(outDir: string = DEFAULT_OUT_DIR): void {
+	mkdirSync(outDir, { recursive: true });
+
+	for (const [fileName, source] of Object.entries(BRAND_FAVICONS)) {
+		copyFileSync(source, resolve(outDir, fileName));
+		chmodSync(resolve(outDir, fileName), 0o644);
+	}
+}
