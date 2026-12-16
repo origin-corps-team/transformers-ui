@@ -1,7 +1,7 @@
 {
-	"name": "@origin-corps-team/transformers-chat",
+	"name": "@origin-corps-team/transformers-ui-app",
 	"version": "0.4.0",
-	"description": "Transformers Chat, the chat app for transformers. Run it with npx @origin-corps-team/transformers-chat against any transformers-server.",
+	"description": "Transformers UI, the chat app for transformers. Run it with npx @origin-corps-team/transformers-ui-app against any transformers-server.",
 	"keywords": [
 		"transformers",
 		"transformers-server",
@@ -19,7 +19,7 @@
 	"bugs": "https://github.com/origin-corps-team/transformers-ui/issues",
 	"type": "module",
 	"bin": {
-		"transformers-chat": "bin/cli.js"
+		"transformers-ui": "bin/cli.js"
 	},
 	"exports": {
 		"./cli": "./bin/cli.js",

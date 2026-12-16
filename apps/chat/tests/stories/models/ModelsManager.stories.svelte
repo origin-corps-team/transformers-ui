@@ -14,7 +14,7 @@
 		parameters: {
 			layout: 'fullscreen'
 		},
-		title: 'Transformers Chat/Models/ModelsManager'
+		title: 'App/Models/ModelsManager'
 	});
 
 	const option = (model: string, name: string, contextLength?: number): ModelOption => ({

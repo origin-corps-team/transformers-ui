@@ -48,7 +48,7 @@ const upload = {
 	content: '{"type":"session","harness":"transformers","id":"c1"}',
 	isPrivate: true,
 	path: 'trace.jsonl',
-	repoId: 'me/transformers-chat-traces'
+	repoId: 'me/transformers-ui-traces'
 };
 
 beforeEach(() => {
@@ -88,7 +88,7 @@ describe('Hub calls', () => {
 		respond({
 			'/api/datasets?direction=-1&limit=100&sort=lastModified&author=me': () =>
 				json([
-					{ id: 'me/transformers-chat-traces', private: false },
+					{ id: 'me/transformers-ui-traces', private: false },
 					{ id: 'me/secret', private: true }
 				])
 		});
@@ -96,7 +96,7 @@ describe('Hub calls', () => {
 		const datasets = await listDatasets(TOKEN, 'me');
 
 		expect(datasets).toEqual([
-			{ id: 'me/transformers-chat-traces', isPrivate: false },
+			{ id: 'me/transformers-ui-traces', isPrivate: false },
 			{ id: 'me/secret', isPrivate: true }
 		]);
 		expect(new Headers(calls[0].init?.headers).get('Authorization')).toBe(`Bearer ${TOKEN}`);
@@ -104,18 +104,18 @@ describe('Hub calls', () => {
 
 	it('creates a missing dataset, then commits the trace as one regular file', async () => {
 		respond({
-			'/api/datasets/me/transformers-chat-traces': () => json({ error: 'not found' }, 404),
-			'/api/datasets/me/transformers-chat-traces/commit/main': () => json({ commitUrl: 'x' }),
-			'/api/datasets/me/transformers-chat-traces/preupload/main': () =>
+			'/api/datasets/me/transformers-ui-traces': () => json({ error: 'not found' }, 404),
+			'/api/datasets/me/transformers-ui-traces/commit/main': () => json({ commitUrl: 'x' }),
+			'/api/datasets/me/transformers-ui-traces/preupload/main': () =>
 				json({ files: [{ path: 'trace.jsonl', uploadMode: 'regular' }] }),
 			'/api/repos/create': () => json({ url: 'x' })
 		});
 
 		const url = await uploadTrace(TOKEN, upload);
 
-		expect(url).toBe('https://huggingface.co/datasets/me/transformers-chat-traces/blob/main/trace.jsonl');
+		expect(url).toBe('https://huggingface.co/datasets/me/transformers-ui-traces/blob/main/trace.jsonl');
 		expect(JSON.parse(String(calls[1].init?.body))).toEqual({
-			name: 'transformers-chat-traces',
+			name: 'transformers-ui-traces',
 			organization: 'me',
 			private: true,
 			type: 'dataset'
@@ -136,7 +136,7 @@ describe('Hub calls', () => {
 
 	it('leaves an existing dataset as it is', async () => {
 		respond({
-			'/api/datasets/me/transformers-chat-traces': () => json({ id: 'me/transformers-chat-traces' }),
+			'/api/datasets/me/transformers-ui-traces': () => json({ id: 'me/transformers-ui-traces' }),
 			'/commit/main': () => json({}),
 			'/preupload/main': () => json({ files: [{ uploadMode: 'regular' }] })
 		});
@@ -148,7 +148,7 @@ describe('Hub calls', () => {
 
 	it('refuses a dataset that stores .jsonl with LFS', async () => {
 		respond({
-			'/api/datasets/me/transformers-chat-traces': () => json({}),
+			'/api/datasets/me/transformers-ui-traces': () => json({}),
 			'/preupload/main': () => json({ files: [{ uploadMode: 'lfs' }] })
 		});
 
@@ -157,26 +157,26 @@ describe('Hub calls', () => {
 
 	it('explains a dataset the sign-in may not write to', async () => {
 		respond({
-			'/api/datasets/me/transformers-chat-traces': () => json({}),
+			'/api/datasets/me/transformers-ui-traces': () => json({}),
 			'/preupload/main': () => json({ error: 'Forbidden' }, 403)
 		});
 
 		await expect(uploadTrace(TOKEN, upload)).rejects.toThrow('datasets it created');
 		await expect(uploadTrace(TOKEN, upload)).rejects.toMatchObject({
 			name: 'HfNotWritableError',
-			repoId: 'me/transformers-chat-traces'
+			repoId: 'me/transformers-ui-traces'
 		});
 		await expect(uploadTrace(TOKEN, upload)).rejects.toBeInstanceOf(HfNotWritableError);
 	});
 
 	it('explains a dataset the sign-in cannot see, which it cannot create either', async () => {
 		respond({
-			'/api/datasets/me/transformers-chat-traces': () => json({ error: 'Not found' }, 404),
+			'/api/datasets/me/transformers-ui-traces': () => json({ error: 'Not found' }, 404),
 			'/api/repos/create': () => json({ error: 'You already created this dataset repo' }, 409)
 		});
 
 		await expect(uploadTrace(TOKEN, upload)).rejects.toThrow(
-			'You cannot add traces to me/transformers-chat-traces.'
+			'You cannot add traces to me/transformers-ui-traces.'
 		);
 	});
 
@@ -194,7 +194,7 @@ describe('Hub calls', () => {
 
 	it('gives up on a call the Hub does not answer, instead of waiting for good', async () => {
 		respond({
-			'/api/datasets/me/transformers-chat-traces': () => json({}),
+			'/api/datasets/me/transformers-ui-traces': () => json({}),
 			'/preupload/main': () => {
 				throw new DOMException('The operation timed out.', 'TimeoutError');
 			}
@@ -225,7 +225,7 @@ describe('Hub calls', () => {
 			return timeout(ms);
 		});
 		respond({
-			'/api/datasets/me/transformers-chat-traces': () => json({}),
+			'/api/datasets/me/transformers-ui-traces': () => json({}),
 			'/commit/main': () => json({}),
 			'/preupload/main': () => json({ files: [{ uploadMode: 'regular' }] })
 		});

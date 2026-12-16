@@ -11,7 +11,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Content/MarkdownContent'
+		title: 'App/Content/MarkdownContent'
 	});
 </script>
 

@@ -1,3 +1,3 @@
 #!/usr/bin/env node
-// `npx transformers-chat` runs the command of @origin-corps-team/transformers-chat, which carries the app
-import '@origin-corps-team/transformers-chat/cli';
+// `npx @origin-corps-team/transformers-ui-cli` runs the command of @origin-corps-team/transformers-ui-app, which carries the app
+import '@origin-corps-team/transformers-ui-app/cli';

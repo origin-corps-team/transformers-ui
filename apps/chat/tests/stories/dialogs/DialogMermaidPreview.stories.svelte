@@ -10,7 +10,7 @@
 		parameters: {
 			layout: 'fullscreen'
 		},
-		title: 'Transformers Chat/Dialogs/DialogMermaidPreview'
+		title: 'App/Dialogs/DialogMermaidPreview'
 	});
 </script>
 

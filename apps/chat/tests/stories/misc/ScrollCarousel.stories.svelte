@@ -11,7 +11,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Misc/ScrollCarousel'
+		title: 'App/Misc/ScrollCarousel'
 	});
 
 	const items = Array.from({ length: 12 }, (_, index) => index + 1);

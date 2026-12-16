@@ -1,5 +1,5 @@
 /**
- * Records Transformers Chat's demo videos with the harness in ui/lib/demo:
+ * Records Transformers UI's demo videos with the harness in ui/lib/demo:
  *
  *   node demo/cli.ts pr <number>   record the ```ts demo block from a PR description, a video per test
  *                                  (--trust <sha> to record someone else's PR at that head commit)

@@ -2,7 +2,7 @@ import { withBase } from './base-path';
 
 /**
  * Where the transformers-server is. By default it serves the app, so its API is on the app's own
- * origin. An app hosted apart from it (a static host, `npx transformers-chat --server`) names it in
+ * origin. An app hosted apart from it (a static host, `npx transformers-ui --server`) names it in
  * `config.json`, a file next to index.html: `{ "server": "http://localhost:9931" }`.
  */
 

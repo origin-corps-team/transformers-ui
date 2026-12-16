@@ -1,11 +1,11 @@
 <!--
 	How the Transformers icon is used, one case per section (section picks which; each is a story of Brand/Logo/Usage, but
-	the splash screens, which are UI/Foundations/Brand): as its two glyphs of Transformers Sans (U+E000 for text, U+E001, the
+	the splash screens, which are UI/Foundations/Brand): as its two glyphs of OriginSans (U+E000 for text, U+E001, the
 	capital form at the lockup's proportion) in display type and buttons, the two lockups in context (Transformers in Sans,
 	transformers in Mono), in a download badge and in running text, then as the web app's favicon, PWA, maskable and Apple
 	touch icons and its splash screens, with their proportions and placement drawn in, the native apps' icons as they
 	ship (from origin-corps-team/Transformers-macOS and Transformers-Windows), and in the social avatars, with how it is optically centred in
-	a circle. The app icons follow Transformers Chat's own pwa-assets.config.ts (PWA_ASSET_GENERATOR) and
+	a circle. The app icons follow Transformers UI's own pwa-assets.config.ts (PWA_ASSET_GENERATOR) and
 	make-icons-circular.js, but are drawn with the L: the files it ships still carry the old transformers mark. It sits
 	in the logo showcase's frame (ShowcaseFrame), on its colours.
 -->
@@ -236,19 +236,19 @@
 
 <!-- 1. in type -->
 {#if section === 'glyphs'}
-	<p class="kicker">In Transformers Sans · U+E002, U+E001 and U+E000</p>
+	<p class="kicker">In OriginSans · U+E002, U+E001 and U+E000</p>
 
 	<h2>Three glyphs of the font</h2>
 
 	<p>
-		The icon is a character of Transformers Sans, in two sizes, so anything set in it can carry the mark
+		The icon is a character of OriginSans, in two sizes, so anything set in it can carry the mark
 		without an image, in the text's colour and weight. U+E001 is the one to reach for: the icon 1.24
 		times the cap height, centred on the capitals, with the lockup's gap after it. Use it in small
 		text, in controls and before a name, where a cap-height mark would read as smaller than the
 		letters. U+E000 sits on the baseline at exactly the cap height: keep it for headlines, where the
 		icon should sit quietly among large capitals and not stand out. In all caps, the case feature
 		swaps U+E000 for U+E001. U+E002 is the lockup: U+E001 with the space after it built in, typed
-		straight before the name, in Transformers Sans or in Transformers Mono, which carries it too.
+		straight before the name, in OriginSans or in OriginMono, which carries it too.
 	</p>
 
 	<div class="display" data-readme="icon-glyphs">
@@ -308,7 +308,7 @@
 	</div>
 {/if}
 
-<!-- 3. the lockups: Transformers in Transformers Sans, transformers in Transformers Mono -->
+<!-- 3. the lockups: Transformers in OriginSans, transformers in OriginMono -->
 {#if section === 'context'}
 	<p class="kicker">The lockups in context</p>
 
@@ -316,10 +316,10 @@
 
 	<p>
 		The two lockups at the sizes they are used at: the README banner, app headers, a terminal, a
-		footer and a hero. Transformers, the app, is set in Transformers Sans with its capital L; transformers, the
-		engine, in Transformers Mono and all lowercase, as it is typed in a terminal. Both start with the
+		footer and a hero. Transformers, the app, is set in OriginSans with its capital L; transformers, the
+		engine, in OriginMono and all lowercase, as it is typed in a terminal. Both start with the
 		lockup glyph, U+E002: the capital icon with the gap built in, so the lockup is one character and
-		the name. Transformers Mono's is drawn a little larger: with the icons matched, transformers's wider,
+		the name. OriginMono's is drawn a little larger: with the icons matched, transformers's wider,
 		heavier letters set at 90% of Transformers's. The transformers lockup always sits on a neutral ground
 		(white, the greys, ink); only the Transformers lockup goes on colour, the day sky and the night sky.
 	</p>
@@ -346,7 +346,7 @@
 			<span class="links">Settings</span>
 		</div>
 
-		<!-- terminal output: Transformers Mono's own one-cell icon, so the columns line up -->
+		<!-- terminal output: OriginMono's own one-cell icon, so the columns line up -->
 		<pre class="ctx terminal" data-readme="lockup-in-context"><span class="prompt">$</span
 			> transformers-server -m model.gguf --port 9931
 <span class="banner"> transformers</span> b6123 · listening on http://127.0.0.1:9931
@@ -473,7 +473,7 @@
 		of them start from the favicon, the icon with a {percent(
 			PWA_ASSET_GENERATOR.FAVICON_PADDING / 2
 		)} margin; the square icons add the generator's 30% padding, and the PWA icon is the maskable one
-		at 85%, cut round. The files Transformers Chat ships still carry the old transformers mark; these are drawn
+		at 85%, cut round. The files Transformers UI ships still carry the old transformers mark; these are drawn
 		with the L.
 	</p>
 
@@ -603,7 +603,7 @@
 
 <style>
 	.glyph {
-		font-family: 'Transformers Sans', var(--body);
+		font-family: 'OriginSans', var(--body);
 	}
 
 	/* 1 */
@@ -614,10 +614,10 @@
 	.lockup {
 		margin: 0;
 		font:
-			700 clamp(48px, 9vw, 112px) / 1.15 'Transformers Sans',
+			700 clamp(48px, 9vw, 112px) / 1.15 'OriginSans',
 			var(--body);
 	}
-	/* transformers's U+E002 is 1 / 0.9 times Transformers Sans's: at 90% of the size the icon matches Transformers's, the name smaller */
+	/* transformers's U+E002 is 1 / 0.9 times OriginSans's: at 90% of the size the icon matches Transformers's, the name smaller */
 	.lockup.mono {
 		font-family: var(--mono);
 		font-size: clamp(43px, 8.1vw, 101px);
@@ -657,12 +657,12 @@
 	}
 	.small-sample {
 		font:
-			400 15px / 1.5 'Transformers Sans',
+			400 15px / 1.5 'OriginSans',
 			var(--body);
 	}
 	.sample {
 		font:
-			700 44px / 1.15 'Transformers Sans',
+			700 44px / 1.15 'OriginSans',
 			var(--body);
 	}
 
@@ -684,7 +684,7 @@
 	}
 	.ctx .mark {
 		flex: none;
-		font-family: 'Transformers Sans', var(--body);
+		font-family: 'OriginSans', var(--body);
 		font-weight: 700;
 		line-height: 1;
 		white-space: nowrap;
@@ -695,7 +695,7 @@
 	.ctx .links {
 		margin-left: auto;
 		font:
-			400 13px / 1.25 'Transformers Sans',
+			400 13px / 1.25 'OriginSans',
 			var(--body);
 		color: var(--l-muted);
 		white-space: nowrap;
@@ -749,7 +749,7 @@
 		box-shadow: inset 0 0 0 1px var(--l-rule);
 	}
 
-	/* transformers's lockup in Transformers Mono, which carries the same U+E002 */
+	/* transformers's lockup in OriginMono, which carries the same U+E002 */
 	.ctx.mono .mark,
 	.ctx.mono .links {
 		font-family: var(--mono);
@@ -803,7 +803,7 @@
 	/* the capital glyph at 20 px: an 18 px icon */
 	.badge-icon {
 		font:
-			700 20px / 1 'Transformers Sans',
+			700 20px / 1 'OriginSans',
 			var(--body);
 	}
 	.badge :global(.badge-lucide) {
@@ -816,14 +816,14 @@
 	}
 	.badge-top {
 		font:
-			500 10px / 1.2 'Transformers Sans',
+			500 10px / 1.2 'OriginSans',
 			var(--body);
 		letter-spacing: 0.02em;
 		opacity: 0.75;
 	}
 	.badge-name {
 		font:
-			600 18px / 1.15 'Transformers Sans',
+			600 18px / 1.15 'OriginSans',
 			var(--body);
 		letter-spacing: -0.01em;
 	}
@@ -851,12 +851,12 @@
 	.inline p {
 		margin: 0;
 		max-width: 62ch;
-		font-family: 'Transformers Sans', var(--body);
+		font-family: 'OriginSans', var(--body);
 		line-height: 1.5;
 	}
 	.inline .big {
 		font:
-			700 clamp(28px, 4vw, 44px) / 1.15 'Transformers Sans',
+			700 clamp(28px, 4vw, 44px) / 1.15 'OriginSans',
 			var(--body);
 	}
 
@@ -914,12 +914,12 @@
 	}
 	.icon-label {
 		font:
-			600 15px / 1.3 'Transformers Sans',
+			600 15px / 1.3 'OriginSans',
 			var(--body);
 	}
 	.icon-spec {
 		font:
-			400 13px / 1.4 'Transformers Sans',
+			400 13px / 1.4 'OriginSans',
 			var(--body);
 		color: var(--l-muted);
 	}
@@ -939,7 +939,7 @@
 		margin-top: 2.5rem;
 		color: var(--l-muted);
 		font:
-			400 17px / 1.5 'Transformers Sans',
+			400 17px / 1.5 'OriginSans',
 			var(--body);
 	}
 	/* the native apps' icons: their files as they are, on their own grounds */

@@ -18,7 +18,7 @@ function close(server: http.Server): Promise<void> {
 	return new Promise((resolve) => server.close(() => resolve()));
 }
 
-describe('transformers-chat CLI arguments', () => {
+describe('transformers-ui CLI arguments', () => {
 	it('starts on the defaults with no arguments', () => {
 		const options = parseCliArgs([]);
 
@@ -73,27 +73,27 @@ describe('transformers-chat CLI arguments', () => {
 	});
 });
 
-describe('transformers-chat packages', () => {
-	it('keeps the transformers-chat alias on the version of @origin-corps-team/transformers-chat', async () => {
+describe('transformers-ui packages', () => {
+	it('keeps the CLI alias on the version of @origin-corps-team/transformers-ui-app', async () => {
 		const read = async (path: string) =>
 			JSON.parse(await readFile(new URL(path, import.meta.url), 'utf8'));
 		const app = await read('../../package.json');
 		const alias = await read('../../alias/package.json');
 
 		expect(app.private).toBeUndefined();
-		expect(app.bin['transformers-chat']).toBe('bin/cli.js');
+		expect(app.bin['transformers-ui']).toBe('bin/cli.js');
 		expect(alias.version).toBe(app.version);
 		expect(alias.dependencies[app.name]).toBe(app.version);
 	});
 });
 
-describe('transformers-chat build', () => {
+describe('transformers-ui build', () => {
 	let dist: string;
 	let work: string;
 
 	beforeAll(async () => {
-		dist = await mkdtemp(join(tmpdir(), 'transformers-chat-dist-'));
-		work = await mkdtemp(join(tmpdir(), 'transformers-chat-out-'));
+		dist = await mkdtemp(join(tmpdir(), 'transformers-ui-dist-'));
+		work = await mkdtemp(join(tmpdir(), 'transformers-ui-out-'));
 		await mkdir(join(dist, '_app'), { recursive: true });
 		await writeFile(join(dist, 'index.html'), '<!doctype html>');
 		await writeFile(join(dist, '_app', 'app.js'), 'export {};');
@@ -149,15 +149,15 @@ describe('transformers-chat build', () => {
 	});
 });
 
-describe('transformers-chat server', () => {
+describe('transformers-ui server', () => {
 	let dist: string;
 	let chat: http.Server;
 	let chatUrl: string;
 
 	beforeAll(async () => {
-		dist = await mkdtemp(join(tmpdir(), 'transformers-chat-dist-'));
+		dist = await mkdtemp(join(tmpdir(), 'transformers-ui-dist-'));
 		await mkdir(join(dist, '_app', 'immutable'), { recursive: true });
-		await writeFile(join(dist, 'index.html'), '<!doctype html><title>Transformers Chat</title>');
+		await writeFile(join(dist, 'index.html'), '<!doctype html><title>Transformers UI</title>');
 		await writeFile(join(dist, 'sw.js'), 'self;');
 		await writeFile(join(dist, 'service-worker.js'), 'self;');
 		await writeFile(join(dist, '_app', 'immutable', 'app.abc123.js'), 'export {};');
@@ -179,7 +179,7 @@ describe('transformers-chat server', () => {
 		expect(res.headers.get('cache-control')).toBe('no-cache');
 		expect(res.headers.get('cross-origin-embedder-policy')).toBe('require-corp');
 		expect(res.headers.get('cross-origin-opener-policy')).toBe('same-origin');
-		expect(await res.text()).toContain('Transformers Chat');
+		expect(await res.text()).toContain('Transformers UI');
 
 		const again = await fetch(`${chatUrl}/`, {
 			headers: { 'If-None-Match': res.headers.get('etag') ?? '' }

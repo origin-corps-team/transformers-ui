@@ -15,7 +15,7 @@
 		parameters: {
 			layout: 'fullscreen'
 		},
-		title: 'Transformers Chat/Chat/ChatForm/ChatFormActionAddDrawer'
+		title: 'App/Chat/ChatForm/ChatFormActionAddDrawer'
 	});
 
 	const WORKING_DIRECTORY = '~/projects/transformers';

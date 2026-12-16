@@ -8,7 +8,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/MCP/McpCapabilitiesBadges'
+		title: 'App/MCP/McpCapabilitiesBadges'
 	});
 </script>
 

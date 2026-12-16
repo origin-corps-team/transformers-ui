@@ -19,7 +19,7 @@
 		parameters: {
 			layout: 'padded'
 		},
-		title: 'Transformers Chat/Chat/ChatMessages/ChatMessageToolCallGroup'
+		title: 'App/Chat/ChatMessages/ChatMessageToolCallGroup'
 	});
 </script>
 

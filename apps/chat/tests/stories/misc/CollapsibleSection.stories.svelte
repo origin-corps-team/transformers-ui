@@ -10,7 +10,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Misc/CollapsibleSection'
+		title: 'App/Misc/CollapsibleSection'
 	});
 </script>
 

@@ -2,7 +2,7 @@
 version: alpha
 name: Transformers UI - Matte Glass
 description: >-
-  Transformers UI, the design system and components of Transformers Chat, the chat client transformers-server
+  Transformers UI, the design system and components of Transformers UI, the chat client transformers-server
   bundles. Neutral and quiet: frosted matte surfaces with faint
   blue-grey hairlines, near-flat fills, and status colours for success, warning, error and info. Tokens come in
   three tiers: primitives, semantic tokens (with a "-dark" twin where dark mode differs) and components. The colors, typography and
@@ -178,52 +178,52 @@ colors:
   elevation-ring-dark: '{colors.white-a18}'
 typography:
   body:
-    fontFamily: 'Transformers Sans'
+    fontFamily: 'OriginSans'
     fontSize: 1rem
     fontWeight: 400
     lineHeight: 1.5rem
   body-sm:
-    fontFamily: 'Transformers Sans'
+    fontFamily: 'OriginSans'
     fontSize: 0.875rem
     fontWeight: 400
     lineHeight: 1.25rem
   label:
-    fontFamily: 'Transformers Sans'
+    fontFamily: 'OriginSans'
     fontSize: 0.875rem
     fontWeight: 500
     lineHeight: 1.25rem
   label-sm:
-    fontFamily: 'Transformers Sans'
+    fontFamily: 'OriginSans'
     fontSize: 0.75rem
     fontWeight: 500
     lineHeight: 1rem
   caption:
-    fontFamily: 'Transformers Sans'
+    fontFamily: 'OriginSans'
     fontSize: 0.75rem
     fontWeight: 400
     lineHeight: 1rem
   caption-sm:
-    fontFamily: 'Transformers Sans'
+    fontFamily: 'OriginSans'
     fontSize: 0.625rem
     fontWeight: 400
     lineHeight: 0.875rem
   title:
-    fontFamily: 'Transformers Sans'
+    fontFamily: 'OriginSans'
     fontSize: 1.125rem
     fontWeight: 600
     lineHeight: 1.75rem
   heading:
-    fontFamily: 'Transformers Sans'
+    fontFamily: 'OriginSans'
     fontSize: 1.5rem
     fontWeight: 600
     lineHeight: 2rem
   display:
-    fontFamily: 'Transformers Sans'
+    fontFamily: 'OriginSans'
     fontSize: 1.875rem
     fontWeight: 600
     lineHeight: 2.25rem
   code:
-    fontFamily: 'Transformers Mono'
+    fontFamily: 'OriginMono'
     fontSize: 0.875rem
     fontWeight: 400
     lineHeight: 1.25rem
@@ -704,7 +704,7 @@ here; if something really is missing, add it here first.
   `bg-fill-*`, `text-fg-*` and `border-line-*-soft` of `success`, `warning`, `danger` and
   `info`, and any other semantic token as `bg-(--surface-lifted)`. In CSS, read the semantic
   token (`var(--surface-page)`). No Tailwind palette classes, no hex.
-- **Type:** Transformers Sans, and Transformers Mono for code, through roles: `text-body` (16px) for chat
+- **Type:** OriginSans, and OriginMono for code, through roles: `text-body` (16px) for chat
   messages and the chat input, `text-body-sm` (14px) for most text, `text-label` (14px, medium)
   for buttons and labels, `text-label-sm` and `text-caption` (12px) for badges and hints,
   `text-caption-sm` (10px) for tags and counts, `text-title` (18px) and `text-heading` (24px)
@@ -735,7 +735,7 @@ here; if something really is missing, add it here first.
 
 ## Overview
 
-**Transformers UI** is the design system and component library this file describes. **Transformers Chat**,
+**Transformers UI** is the design system and component library this file describes. **Transformers UI**,
 built from it, is the local, private chat client that transformers-server bundles, and the native
 Transformers apps (Transformers for Mac, Transformers for Windows) open it in their own window. It should feel calm
 and tool-like: neutral greys, plenty of space, and surfaces that read as frosted matte glass
@@ -746,7 +746,7 @@ warning, error and info), destructive actions, and the content itself.
 There are three layers between a person and a model: the **model** (the weights, a GGUF
 file), the **service** (the server that runs inference: transformers and transformers-server) and the
 **application** (the harness, the UI and UX). The harness, the agentic loop, is its own headless
-package, Transformers Harness (`@origin-corps-team/transformers-harness`), next to Transformers UI (`@origin-corps-team/transformers-ui`). Transformers UI and Transformers Chat are the application
+package, Transformers Harness (`@origin-corps-team/transformers-harness`), next to Transformers UI (`@origin-corps-team/transformers-ui`). Transformers UI and Transformers UI are the application
 layer. Running all three locally is the point: people choose their model and keep their
 conversations and traces, so the UI never assumes a cloud account or hides which model runs.
 The service need not be on the same machine: a server can be run by one person and shared by
@@ -874,13 +874,13 @@ palette, buttons, fields, badges and shadows.
 
 ## Typography
 
-The UI uses Transformers Sans for all text, headings included (with the system sans-serif stack as its
-fallback), and Transformers Mono for code (with the system monospace stack as its fallback). Transformers Sans
+The UI uses OriginSans for all text, headings included (with the system sans-serif stack as its
+fallback), and OriginMono for code (with the system monospace stack as its fallback). OriginSans
 is one variable font with an optical size axis: the browser sets it from the font-size, so text at
 16px gets the UI spacing and kerning, 36px and up the tighter Display setting and text under 16px a
 looser Small one, with a blend in between. Nothing needs choosing per element; pin a point only to
 show it, with `font-variation-settings: 'opsz' 16` or `36`. Its line box is 1.25 at every size, centred on the
-cap height; large headings set `line-height: 1.15` themselves. Transformers Mono keeps every character,
+cap height; large headings set `line-height: 1.15` themselves. OriginMono keeps every character,
 its coding ligatures included, in one cell, so code and numbers line up in columns. Type is set through roles that fix size and line height together, and for labels and headings the weight too:
 
 - `body` (16/24): chat messages and the chat input.

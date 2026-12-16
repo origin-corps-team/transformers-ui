@@ -17,13 +17,13 @@
 
 # Introduction
 
-<p class="lead">This is where <strong>Transformers UI</strong> and <strong>Transformers Chat</strong> are designed, built and checked. Everything in it is the real component, font or file, so what you see here is what ships. The <strong>Transformers Brand</strong> and the communications made with it have their own Storybook, in transformers-brand.</p>
+<p class="lead">This is where <strong>Transformers UI</strong> and <strong>Transformers UI</strong> are designed, built and checked. Everything in it is the real component, font or file, so what you see here is what ships. The <strong>Transformers Brand</strong> and the communications made with it have their own Storybook, in transformers-brand.</p>
 
 ## In short
 
-The component library **Transformers UI**, built on the **Transformers Brand** (the icon, Transformers Sans and Transformers Mono, the colours), and the app **Transformers Chat** built from it, in one place, for the people and agents who design and build Transformers products.
+The component library **Transformers UI**, built on the **Transformers Brand** (the icon, OriginSans and OriginMono, the colours), and the app **Transformers UI** built from it, in one place, for the people and agents who design and build Transformers products.
 
-<Figure n={1} caption="The building blocks, from the bottom: the Transformers Brand, in transformers-brand, Transformers UI built on it and Transformers Chat built from that. The communications are made from the brand and the app, in transformers-brand too.">
+<Figure n={1} caption="The building blocks, from the bottom: the Transformers Brand, in transformers-brand, Transformers UI built on it and Transformers UI built from that. The communications are made from the brand and the app, in transformers-brand too.">
 	<Stack />
 </Figure>
 
@@ -41,7 +41,7 @@ The component library **Transformers UI**, built on the **Transformers Brand** (
 
 ## How it fits together
 
-<Figure n={4} caption="The products and their repositories. transformers-brand supplies the brand; transformers holds the engine, Transformers UI in ui/lib/ui and Transformers Chat in ui/apps/chat, this Storybook's home; the native apps run transformers-server and open Transformers Chat. transformers shows models the way Transformers Chat does.">
+<Figure n={4} caption="The products and their repositories. transformers-brand supplies the brand; transformers holds the engine, Transformers UI in ui/lib/ui and Transformers UI in ui/apps/chat, this Storybook's home; the native apps run transformers-server and open Transformers UI. transformers shows models the way Transformers UI does.">
 	<Products />
 </Figure>
 

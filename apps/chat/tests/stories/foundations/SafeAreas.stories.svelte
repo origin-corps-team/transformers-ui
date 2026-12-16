@@ -9,7 +9,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Foundations/Safe areas'
+		title: 'App/Foundations/Safe areas'
 	});
 
 	/** An iPhone's status bar and home indicator, as an installed app sees them. */

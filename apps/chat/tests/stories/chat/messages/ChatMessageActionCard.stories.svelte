@@ -11,7 +11,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Chat/ChatMessages/ChatMessageActionCard'
+		title: 'App/Chat/ChatMessages/ChatMessageActionCard'
 	});
 
 	const onDecision = () => {};

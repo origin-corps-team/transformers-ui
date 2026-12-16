@@ -1,6 +1,6 @@
 // Plain-language lines for the tool calls of a trace. The phrasing itself is
 // Transformers Harness's (`createTracePhraser`), which knows transformers-server's built-in
-// tools; this module adds Transformers Chat's own: the browser tools, web search and
+// tools; this module adds Transformers UI's own: the browser tools, web search and
 // tool_search.
 
 import {

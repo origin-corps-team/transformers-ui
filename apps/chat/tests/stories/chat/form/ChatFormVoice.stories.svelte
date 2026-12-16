@@ -19,7 +19,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Chat/ChatForm/Voice'
+		title: 'App/Chat/ChatForm/Voice'
 	});
 
 	const SCRIPT = 'What is the difference between a KV cache and a prompt cache';

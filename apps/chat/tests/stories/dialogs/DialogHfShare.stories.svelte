@@ -10,12 +10,12 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Dialogs/HfShareDialog'
+		title: 'App/Dialogs/HfShareDialog'
 	});
 </script>
 
 <Story
-	args={{ account: fakeAccountWith('agent-traces', 'transformers-chat-traces') }}
+	args={{ account: fakeAccountWith('agent-traces', 'transformers-ui-traces') }}
 	name="DatasetsToAddTo"
 />
 

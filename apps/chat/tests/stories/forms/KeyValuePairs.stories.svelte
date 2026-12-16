@@ -11,7 +11,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Forms/KeyValuePairs'
+		title: 'App/Forms/KeyValuePairs'
 	});
 </script>
 

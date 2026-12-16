@@ -10,7 +10,7 @@
 			layout: 'centered'
 		},
 		tags: ['!dev'],
-		title: 'Transformers Chat/Chat/ChatForm/ChatScreenForm/Accessibility'
+		title: 'App/Chat/ChatForm/ChatScreenForm/Accessibility'
 	});
 </script>
 

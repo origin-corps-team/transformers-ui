@@ -18,7 +18,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Chat/ChatForm/ChatFormPickerMcpPrompts'
+		title: 'App/Chat/ChatForm/ChatFormPickerMcpPrompts'
 	});
 
 	// keeps the picker in its loading state

@@ -6,5 +6,5 @@
 export * from '@origin-corps-team/transformers-harness/trace';
 
 export function createHarness(): never {
-	throw new Error('This build of Transformers Chat has no agentic loop.');
+	throw new Error('This build of Transformers UI has no agentic loop.');
 }

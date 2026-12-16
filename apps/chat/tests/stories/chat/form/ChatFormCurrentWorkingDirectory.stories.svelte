@@ -28,7 +28,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Chat/ChatForm/ChatFormCurrentWorkingDirectory'
+		title: 'App/Chat/ChatForm/ChatFormCurrentWorkingDirectory'
 	});
 
 	const directoryEntries = toGlobEntries(

@@ -18,7 +18,7 @@
 		parameters: {
 			layout: 'fullscreen'
 		},
-		title: 'Transformers Chat/Settings/SettingsSheet'
+		title: 'App/Settings/SettingsSheet'
 	});
 
 	const titleOf = (slug: string) =>

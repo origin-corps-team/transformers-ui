@@ -6,4 +6,4 @@ export const ZIP_MAGIC = [0x50, 0x4b];
 export const SETTINGS_ARCHIVE_ENTRY = 'settings.json';
 
 // Filename of a full backup ZIP (conversations and settings), after its date.
-export const BACKUP_ARCHIVE_NAME = 'transformers_chat_backup';
+export const BACKUP_ARCHIVE_NAME = 'transformers_ui_backup';

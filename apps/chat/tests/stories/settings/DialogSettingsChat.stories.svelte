@@ -8,7 +8,7 @@
 		parameters: {
 			layout: 'fullscreen'
 		},
-		title: 'Transformers Chat/Settings/DialogSettingsChat'
+		title: 'App/Settings/DialogSettingsChat'
 	});
 </script>
 

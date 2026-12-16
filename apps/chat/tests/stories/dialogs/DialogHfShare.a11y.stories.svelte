@@ -10,7 +10,7 @@
 			layout: 'centered'
 		},
 		tags: ['!dev'],
-		title: 'Transformers Chat/Dialogs/HfShareDialog/Accessibility'
+		title: 'App/Dialogs/HfShareDialog/Accessibility'
 	});
 </script>
 

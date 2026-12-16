@@ -9,7 +9,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Chat/ChatScreen/ChatScreenStreamResumeStatus'
+		title: 'App/Chat/ChatScreen/ChatScreenStreamResumeStatus'
 	});
 </script>
 

@@ -8,7 +8,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Navigation/SidebarNavigation'
+		title: 'App/Navigation/SidebarNavigation'
 	});
 </script>
 

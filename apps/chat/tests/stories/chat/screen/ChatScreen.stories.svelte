@@ -34,7 +34,7 @@
 		parameters: {
 			layout: 'fullscreen'
 		},
-		title: 'Transformers Chat/Chat/ChatScreen/ChatScreen'
+		title: 'App/Chat/ChatScreen/ChatScreen'
 	});
 
 	// the streamed reply ends with this sentence, so it is on screen only once the stream is done

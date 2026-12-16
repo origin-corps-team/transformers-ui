@@ -8,7 +8,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Chat/ChatScreen/ChatScreenServerError'
+		title: 'App/Chat/ChatScreen/ChatScreenServerError'
 	});
 
 	function seedServer(state: { error: string | null; loading?: boolean; status?: number | null }) {

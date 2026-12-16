@@ -29,7 +29,7 @@ export const STORYBOOK_SECTIONS: StorybookSection[] = [
 	},
 	{
 		holds: 'The app: its screens and the parts they are built from',
-		name: 'Transformers Chat',
+		name: 'App',
 		pages: [
 			'Foundations',
 			'Mobile',

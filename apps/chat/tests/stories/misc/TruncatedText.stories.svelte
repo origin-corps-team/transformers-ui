@@ -10,7 +10,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Misc/TruncatedText'
+		title: 'App/Misc/TruncatedText'
 	});
 </script>
 

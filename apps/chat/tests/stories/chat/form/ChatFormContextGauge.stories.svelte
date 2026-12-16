@@ -20,7 +20,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Chat/ChatForm/ChatFormContextGauge'
+		title: 'App/Chat/ChatForm/ChatFormContextGauge'
 	});
 
 	const N_CTX = 32768;

@@ -10,7 +10,7 @@
 			layout: 'centered'
 		},
 		tags: ['!dev'],
-		title: 'Transformers Chat/Misc/ScrollCarousel/Accessibility'
+		title: 'App/Misc/ScrollCarousel/Accessibility'
 	});
 </script>
 

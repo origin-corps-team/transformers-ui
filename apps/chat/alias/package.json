@@ -1,7 +1,7 @@
 {
-	"name": "transformers-chat",
+	"name": "@origin-corps-team/transformers-ui-cli",
 	"version": "0.4.0",
-	"description": "npx transformers-chat: runs Transformers Chat, the chat app for transformers. Same as npx @origin-corps-team/transformers-chat.",
+	"description": "npx @origin-corps-team/transformers-ui-cli: runs Transformers UI, the chat app for transformers. Same as npx @origin-corps-team/transformers-ui-app.",
 	"keywords": [
 		"transformers",
 		"transformers-server",
@@ -19,7 +19,7 @@
 	"bugs": "https://github.com/origin-corps-team/transformers-ui/issues",
 	"type": "module",
 	"bin": {
-		"transformers-chat": "cli.js"
+		"transformers-ui-cli": "cli.js"
 	},
 	"files": [
 		"cli.js"
@@ -28,6 +28,6 @@
 		"node": ">=20"
 	},
 	"dependencies": {
-		"@origin-corps-team/transformers-chat": "0.4.0"
+		"@origin-corps-team/transformers-ui-app": "0.4.0"
 	}
 }

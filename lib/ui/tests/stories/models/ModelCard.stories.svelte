@@ -5,7 +5,7 @@
 	import { Database, Download, ScrollText } from '@lucide/svelte';
 	import { ModelCapabilityIcons, ModelCard, ModelId, ModelOrgAvatar } from '@origin-corps-team/transformers-ui/models';
 
-	// the surface every model card shares, Transformers Chat's Discover and models page among them: the avatar and name are the
+	// the surface every model card shares, Transformers UI's Discover and models page among them: the avatar and name are the
 	// card's one button (or link), capabilities and a description in the body, facts at the foot
 	const { Story } = defineMeta({
 		component: ModelCard,

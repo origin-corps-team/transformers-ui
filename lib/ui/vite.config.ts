@@ -45,7 +45,7 @@ export default defineConfig({
       alias: {
         // ui/apps/chat imports through $lib, which SvelteKit 3 dropped; keeping it lets its files be copied as they are
         $lib: "src/lib",
-        // the stories import the package by its published entry points, as an app does, so that Transformers Chat's
+        // the stories import the package by its published entry points, as an app does, so that Transformers UI's
         // Storybook can show them too (it maps the same names onto these sources, see ui/apps/chat/scripts/transformers-ui.js)
         "@origin-corps-team/transformers-ui/ui/*": "src/lib/components/ui/*",
         "@origin-corps-team/transformers-ui/app/*": "src/lib/components/app/*",

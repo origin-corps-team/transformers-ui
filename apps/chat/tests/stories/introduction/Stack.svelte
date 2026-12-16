@@ -1,14 +1,14 @@
 <!--
-	What this Storybook holds, as building blocks: the Transformers Brand at the base, Transformers UI built on it, Transformers Chat built
-	from Transformers UI, and the communications made from the brand and the app beside them. Transformers Chat, the one people use,
-	carries the cinder mark; the brand carries the icon, typed as Transformers Sans's lockup glyph. Beside Transformers Chat, a
+	What this Storybook holds, as building blocks: the Transformers Brand at the base, Transformers UI built on it, Transformers UI built
+	from Transformers UI, and the communications made from the brand and the app beside them. Transformers UI, the one people use,
+	carries the cinder mark; the brand carries the icon, typed as OriginSans's lockup glyph. Beside Transformers UI, a
 	dashed, dimmed slot for the other apps anyone can build on Transformers UI.
 -->
 <div class="stack">
 	<div class="block chat card-surface rounded-xl">
 		<span class="n">03</span>
 
-		<h3>Transformers Chat</h3>
+		<h3>Transformers UI</h3>
 
 		<p>The app, built from Transformers UI</p>
 	</div>
@@ -36,10 +36,10 @@
 	<div class="block brand card-surface rounded-xl">
 		<span class="n">01</span>
 
-		<!-- the lockup glyph, U+E002: Transformers Sans's capital icon with the gap before the name built in -->
+		<!-- the lockup glyph, U+E002: OriginSans's capital icon with the gap before the name built in -->
 		<h3>&#xE002;Transformers Brand</h3>
 
-		<p>The icon, Transformers Sans and Transformers Mono, the colours</p>
+		<p>The icon, OriginSans and OriginMono, the colours</p>
 	</div>
 </div>
 

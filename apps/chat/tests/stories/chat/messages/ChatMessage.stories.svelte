@@ -46,7 +46,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Chat/ChatMessages/ChatMessage'
+		title: 'App/Chat/ChatMessages/ChatMessage'
 	});
 
 	const STREAM_ANSWER =

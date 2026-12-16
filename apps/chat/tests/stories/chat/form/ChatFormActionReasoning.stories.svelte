@@ -16,7 +16,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Chat/ChatForm/ChatFormActionReasoning'
+		title: 'App/Chat/ChatForm/ChatFormActionReasoning'
 	});
 
 	function seedEffort(

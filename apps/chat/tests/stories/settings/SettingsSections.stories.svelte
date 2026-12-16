@@ -9,7 +9,7 @@
 		parameters: {
 			layout: 'fullscreen'
 		},
-		title: 'Transformers Chat/Settings/Sections'
+		title: 'App/Settings/Sections'
 	});
 </script>
 

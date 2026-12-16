@@ -9,7 +9,7 @@
 			layout: 'centered'
 		},
 		tags: ['!dev'],
-		title: 'Transformers Chat/Chat/ChatMessages/ChatMessageStatistics/Accessibility'
+		title: 'App/Chat/ChatMessages/ChatMessageStatistics/Accessibility'
 	});
 </script>
 

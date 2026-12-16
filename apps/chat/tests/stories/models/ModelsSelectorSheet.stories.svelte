@@ -14,7 +14,7 @@
 		parameters: {
 			layout: 'fullscreen'
 		},
-		title: 'Transformers Chat/Models/ModelsSelectorSheet'
+		title: 'App/Models/ModelsSelectorSheet'
 	});
 
 	const model = (name: string, orgName: string): ModelItem => ({

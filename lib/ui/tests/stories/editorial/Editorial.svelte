@@ -18,7 +18,7 @@
 
 <style>
 	.editorial {
-		--mono: 'Transformers Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+		--mono: 'OriginMono', ui-monospace, 'SF Mono', Menlo, monospace;
 		--text: min(40rem, calc(100% - 32px));
 		display: grid;
 		grid-template-columns:

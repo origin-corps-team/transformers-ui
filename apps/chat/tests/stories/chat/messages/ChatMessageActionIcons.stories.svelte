@@ -14,7 +14,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Chat/ChatMessages/ChatMessageActionIcons'
+		title: 'App/Chat/ChatMessages/ChatMessageActionIcons'
 	});
 
 	const onRegenerate = () => {};

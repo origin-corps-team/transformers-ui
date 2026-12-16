@@ -34,7 +34,7 @@
 		parameters: {
 			layout: 'padded'
 		},
-		title: 'Transformers Chat/Chat/ChatMessages/ChatMessageToolCallBlock'
+		title: 'App/Chat/ChatMessages/ChatMessageToolCallBlock'
 	});
 </script>
 

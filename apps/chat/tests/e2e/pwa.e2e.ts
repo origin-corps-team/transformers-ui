@@ -113,8 +113,8 @@ test.describe('PWA Service Worker', () => {
 
 		const manifest = await response.json();
 
-		expect(manifest).toHaveProperty('name', 'Transformers Chat');
-		expect(manifest).toHaveProperty('short_name', 'Transformers Chat');
+		expect(manifest).toHaveProperty('name', 'Transformers UI');
+		expect(manifest).toHaveProperty('short_name', 'Transformers UI');
 		expect(manifest).toHaveProperty('start_url', './');
 		expect(manifest).toHaveProperty('display', 'standalone');
 		expect(manifest.icons).toBeTruthy();

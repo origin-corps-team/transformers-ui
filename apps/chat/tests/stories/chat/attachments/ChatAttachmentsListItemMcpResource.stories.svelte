@@ -14,7 +14,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Chat/ChatAttachments/ChatAttachmentsListItemMcpResource'
+		title: 'App/Chat/ChatAttachments/ChatAttachmentsListItemMcpResource'
 	});
 
 	const onclick = () => console.log('preview');

@@ -8,7 +8,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Content/CollapsibleTerminalBlock'
+		title: 'App/Content/CollapsibleTerminalBlock'
 	});
 </script>
 

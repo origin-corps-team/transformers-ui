@@ -1,5 +1,5 @@
 /**
- * Transformers Chat's demo fixtures on the harness in ui/lib/demo: settings, conversations and a mocked
+ * Transformers UI's demo fixtures on the harness in ui/lib/demo: settings, conversations and a mocked
  * transformers-server set the scene, or a Storybook story stands in for the app.
  */
 
@@ -36,8 +36,8 @@ interface DemoOptions {
 	/** Extra UI settings merged into the seeded config. */
 	settings: Record<string, unknown>;
 	/**
-	 * Storybook story id (`?path=/story/<id>`) recorded instead of Transformers Chat, from the Storybook
-	 * that DEMO_STORYBOOK starts: `ui` (Transformers UI) or `chat` (Transformers Chat).
+	 * Storybook story id (`?path=/story/<id>`) recorded instead of Transformers UI, from the Storybook
+	 * that DEMO_STORYBOOK starts: `ui` (Transformers UI) or `chat` (Transformers UI).
 	 */
 	story: string;
 	/**
@@ -191,7 +191,7 @@ async function seedChats(page: Page, count: number): Promise<void> {
 	);
 }
 
-/** Seeds settings, imports the traces, adds the chats and opens `startPath` in Transformers Chat. */
+/** Seeds settings, imports the traces, adds the chats and opens `startPath` in Transformers UI. */
 async function openChat(
 	page: Page,
 	settings: Record<string, unknown>,
@@ -247,7 +247,7 @@ export const test = base.extend<DemoOptions & { demo: Demo }>({
 		await prepareDemoPage(page, testInfo);
 
 		if (story && !process.env.DEMO_STORYBOOK) {
-			throw new Error('demo: a story demo needs DEMO_STORYBOOK=ui (Transformers UI) or chat (Transformers Chat)');
+			throw new Error('demo: a story demo needs DEMO_STORYBOOK=ui (Transformers UI) or chat (Transformers UI)');
 		}
 
 		if (story) {

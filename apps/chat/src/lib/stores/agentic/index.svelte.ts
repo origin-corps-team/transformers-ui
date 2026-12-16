@@ -1,5 +1,5 @@
 /**
- * AgenticStore - Transformers Chat's side of the agentic loop
+ * AgenticStore - Transformers UI's side of the agentic loop
  *
  * The loop itself is `@origin-corps-team/transformers-harness`: it streams each LLM turn, runs
  * the tool calls and enforces the turn limit. This store gives it what the

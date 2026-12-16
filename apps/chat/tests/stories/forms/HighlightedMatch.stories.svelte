@@ -10,7 +10,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Forms/HighlightedMatch'
+		title: 'App/Forms/HighlightedMatch'
 	});
 </script>
 

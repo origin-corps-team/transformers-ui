@@ -25,7 +25,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Chat/ChatForm/ChatFormPickerMention'
+		title: 'App/Chat/ChatForm/ChatFormPickerMention'
 	});
 
 	const searchTools = { serverHome: SERVER_HOME, serverTools: cwdServerTools };

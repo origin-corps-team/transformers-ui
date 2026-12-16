@@ -1,5 +1,5 @@
 /**
- * What Transformers Chat tells Hugging Face about itself when it signs in, which it does to share a
+ * What Transformers UI tells Hugging Face about itself when it signs in, which it does to share a
  * conversation as an agent trace.
  */
 
@@ -11,11 +11,11 @@ export const HUGGING_FACE_SCOPES = ['openid', 'profile', 'contribute-repos'] as 
 /** The scope a share cannot do without: creating a dataset and committing a trace. */
 export const HUGGING_FACE_REQUIRED_SCOPE = 'contribute-repos';
 /** The name the app registers under, shown on the Hugging Face authorization page. */
-export const HUGGING_FACE_CLIENT_NAME = 'Transformers Chat';
+export const HUGGING_FACE_CLIENT_NAME = 'Transformers UI';
 /** The app's icon, shown for it on Hugging Face: the local Transformers maskable icon (lib/ui assets/brand). */
 export const HUGGING_FACE_LOGO_URL = 'maskable-icon-512x512.svg';
 /** The dataset a first share suggests, under the account's name. */
-export const HUGGING_FACE_DEFAULT_DATASET_NAME = 'transformers-chat-traces';
+export const HUGGING_FACE_DEFAULT_DATASET_NAME = 'transformers-ui-traces';
 /** How long a finished sign-in popup waits to close itself before saying it can be closed. */
 export const HUGGING_FACE_POPUP_CLOSE_GRACE_MS = 400;
 

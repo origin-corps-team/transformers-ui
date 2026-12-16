@@ -17,7 +17,7 @@ if (existsSync(ENV_FILE)) process.loadEnvFile(ENV_FILE);
  *   DEMO_TRANSFORMERS_SERVER   transformers-server binary started when none runs there (default: build/bin)
  *   DEMO_COLOR_SCHEME   light | dark (default: light)
  *   DEMO_POLISH         0 for the plain screencast (default: the branded render, see polish.ts)
- *   DEMO_STORYBOOK      ui | chat: also start that Storybook (Transformers UI's or Transformers Chat's), for story demos
+ *   DEMO_STORYBOOK      ui | chat: also start that Storybook (Transformers UI's or Transformers UI's), for story demos
  *   DEMO_STORYBOOK_PORT port for it (default: 6007)
  */
 

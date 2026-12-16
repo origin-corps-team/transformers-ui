@@ -8,7 +8,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Models/ModelsSelector'
+		title: 'App/Models/ModelsSelector'
 	});
 
 	const mockModel = (id: string, name: string, orgName?: string, tags?: string[]): ModelOption => ({
@@ -46,7 +46,7 @@
 		},
 		{ option: mockModel('gemma-2-9b', 'Gemma-2-9B-IT', 'google') },
 		{ option: mockModel('phi-3-mini', 'Phi-3-mini-4k', 'microsoft') },
-		{ option: mockModel('code-transformers-7b', 'Code-Transformers-7B', 'code-transformers', ['coding']) },
+		{ option: mockModel('code-model-7b', 'Code-Model-7B', 'code-model', ['coding']) },
 		{ option: mockModel('neural-chat-7b', 'Neural-Chat-7B-v3-3', 'intel') }
 	];
 
@@ -66,7 +66,7 @@
 			},
 			{
 				items: [availableModels[3]],
-				orgName: 'code-transformers'
+				orgName: 'code-model'
 			},
 			{
 				items: [availableModels[4]],

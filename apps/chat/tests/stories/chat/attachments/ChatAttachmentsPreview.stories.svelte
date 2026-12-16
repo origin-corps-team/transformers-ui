@@ -19,7 +19,7 @@
 		parameters: {
 			layout: 'fullscreen'
 		},
-		title: 'Transformers Chat/Chat/ChatAttachments/ChatAttachmentsPreview'
+		title: 'App/Chat/ChatAttachments/ChatAttachmentsPreview'
 	});
 
 	// same backdrop as DialogChatAttachmentsPreview

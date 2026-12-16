@@ -34,7 +34,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Chat/ChatAttachments/ChatAttachmentsList'
+		title: 'App/Chat/ChatAttachments/ChatAttachmentsList'
 	});
 
 	const onFileRemove = (id: string) => console.log('remove', id);

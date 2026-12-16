@@ -14,7 +14,7 @@
 		parameters: {
 			layout: 'padded'
 		},
-		title: 'Transformers Chat/Chat/ChatForm/ChatFormBackgroundTaskRow'
+		title: 'App/Chat/ChatForm/ChatFormBackgroundTaskRow'
 	});
 
 	const STARTED_AT = Math.floor(Date.now() / MS_PER_SECOND);

@@ -30,7 +30,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Chat/ChatForm/ChatScreenForm'
+		title: 'App/Chat/ChatForm/ChatScreenForm'
 	});
 
 	const modelServer = {

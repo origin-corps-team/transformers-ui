@@ -12,7 +12,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Badges/InfoBadges'
+		title: 'App/Badges/InfoBadges'
 	});
 </script>
 

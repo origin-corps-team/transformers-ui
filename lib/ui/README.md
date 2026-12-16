@@ -1,7 +1,7 @@
 # @origin-corps-team/transformers-ui
 
-Transformers UI, the design system of Transformers Chat and the Transformers apps, as a package: its tokens, fonts, surfaces and
-components, for Transformers Chat (`ui/apps/chat`) and transformers.pages (transformers). It lives in transformers at `ui/lib/ui`,
+Transformers UI, the design system of Transformers UI and the Transformers apps, as a package: its tokens, fonts, surfaces and
+components, for Transformers UI (`ui/apps/chat`) and transformers.pages (transformers). It lives in transformers at `ui/lib/ui`,
 beside the apps built on it in `ui/apps`.
 
 ## Use
@@ -25,20 +25,20 @@ beside the apps built on it in `ui/apps`.
 
 - `theme.css`: everything: fonts, tokens, surfaces, the Tailwind theme and base styles. It needs Tailwind 4,
   `tw-animate-css` (both peer dependencies) and `@origin-corps-team/transformers-brand`'s `css/colors.css` imported before it.
-- `tokens.css`: the three tiers of tokens only, also after `@origin-corps-team/transformers-brand`'s `css/colors.css`. `fonts.css`: Transformers Sans and Transformers Mono. `surfaces.css`: the matte
+- `tokens.css`: the three tiers of tokens only, also after `@origin-corps-team/transformers-brand`'s `css/colors.css`. `fonts.css`: OriginSans and OriginMono. `surfaces.css`: the matte
   surface utilities.
 - Dark mode is the `dark` class on `<html>`.
 
 ## What's in it
 
 - **Foundations:** the primitive, semantic and component tokens, the type roles (`text-body`, `text-label`…), corner,
-  icon and control-height roles, the matte surfaces and elevations, Transformers Sans and Transformers Mono.
-- **Components:** every base component of Transformers Chat: Alert, AlertDialog, Badge, Button, ButtonGroup, Card, Checkbox,
+  icon and control-height roles, the matte surfaces and elevations, OriginSans and OriginMono.
+- **Components:** every base component of Transformers UI: Alert, AlertDialog, Badge, Button, ButtonGroup, Card, Checkbox,
   Collapsible, ContextMenu, Dialog, Drawer, DropdownMenu, Empty, HoverCard, Input, Label, Popover, RadioGroup,
   ScrollArea, Select, Separator, Skeleton, Switch, Table, Tabs, Textarea, Toggle, ToggleGroup and Tooltip. Each is
-  also its own entry point (`@origin-corps-team/transformers-ui/ui/dialog`), with `cn` and `tv` at `@origin-corps-team/transformers-ui/utils`. Then ActionIcon (an icon button with a tooltip), SearchInput (a search field with a clear button), NativeSelect (the library's select trigger over the OS's own picker, for touch screens), SyntaxHighlightedCode (code as Transformers Chat shows it, in highlight.js's GitHub themes; needs `mode-watcher`) and Logo (the brand mark, transformers-brand's icon), at `@origin-corps-team/transformers-ui/app/actions`, `app/forms`, `app/content` and `app/misc`. A phone's sheets are built from `app/sheets`: `SheetHeader` (the close or back key and the title) and `SheetPages` with `useSheetPages` (a stack of pages that slide) inside a Drawer whose content takes `SHEET_CONTENT_CLASS`, and `InsetList`, `InsetListRow` and `InsetListSplitRow` for their native-style lists. `FILTER_TRIGGER_CLASS` and `FILTER_TOGGLE_ITEM_CLASS` style a filters bar the way Transformers Chat's Models Manager does.
+  also its own entry point (`@origin-corps-team/transformers-ui/ui/dialog`), with `cn` and `tv` at `@origin-corps-team/transformers-ui/utils`. Then ActionIcon (an icon button with a tooltip), SearchInput (a search field with a clear button), NativeSelect (the library's select trigger over the OS's own picker, for touch screens), SyntaxHighlightedCode (code as Transformers UI shows it, in highlight.js's GitHub themes; needs `mode-watcher`) and Logo (the brand mark, transformers-brand's icon), at `@origin-corps-team/transformers-ui/app/actions`, `app/forms`, `app/content` and `app/misc`. A phone's sheets are built from `app/sheets`: `SheetHeader` (the close or back key and the title) and `SheetPages` with `useSheetPages` (a stack of pages that slide) inside a Drawer whose content takes `SHEET_CONTENT_CLASS`, and `InsetList`, `InsetListRow` and `InsetListSplitRow` for their native-style lists. `FILTER_TRIGGER_CLASS` and `FILTER_TOGGLE_ITEM_CLASS` style a filters bar the way Transformers UI's Models Manager does.
 - **App mockups:** MacMenu (Transformers for Mac's menu) and WindowsTray (Transformers for Windows' tray flyout), the native apps' UIs as the brand's communications draw them, with an `annotate` snippet to pin a page's numbered callouts to their edges.
-- **Model UI:** how a model is shown in Transformers Chat and on transformers: `ModelCard`, `ModelFamilyCard` (a family as transformers's catalog
+- **Model UI:** how a model is shown in Transformers UI and on transformers: `ModelCard`, `ModelFamilyCard` (a family as transformers's catalog
   shows it), `ModelId` (name, badges, capability,
   context and size icons), `ModelCapabilityIcons` (icons or labelled badges), `ModelOrgAvatar`, `ModelMetadataItem`,
   `ModelQuantOptions`, `ModelQuantChip`, `ModelQuantRow`, `ModelDraftSidecars`, `ModelDownloadProgressBar`, plus the formatters and
@@ -64,7 +64,7 @@ among lowlight's common languages. Await `loadHighlightLanguages([...])` where h
 
 ## How the apps in this repo use it
 
-Transformers Chat does not install the package: it compiles these sources as part of its own build, so a change here
+Transformers UI does not install the package: it compiles these sources as part of its own build, so a change here
 shows in the app at once and the app keeps no copy of a component or a token. For that to work:
 
 - Sources under `src/lib` import each other by relative path, never through `$lib`, which in an app points at
@@ -78,7 +78,7 @@ shows in the app at once and the app keeps no copy of a component or a token. Fo
 ## Development
 
 - `npm run storybook`: the package's Storybook, with a story for everything it holds; the stories run as tests in
-  `npm test`, and Transformers Chat's Storybook (in `ui/apps/chat`) shows them under Transformers UI
+  `npm test`, and Transformers UI's Storybook (in `ui/apps/chat`) shows them under Transformers UI
 - `npm run dev`: Storybook and a small SvelteKit check page (`src/routes`)
 - `npm run check`: svelte-check
 - `npm run prepack`: build the library into `dist/` and run publint

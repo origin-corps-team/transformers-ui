@@ -10,7 +10,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Forms/InputWithSuggestions'
+		title: 'App/Forms/InputWithSuggestions'
 	});
 
 	const noop = () => {};

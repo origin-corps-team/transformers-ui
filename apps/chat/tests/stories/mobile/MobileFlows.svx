@@ -1,5 +1,5 @@
 <!--
-	Mobile flows: how Transformers Chat works on a phone. What the sidebar's keys open, the three sheets and the pages
+	Mobile flows: how Transformers UI works on a phone. What the sidebar's keys open, the three sheets and the pages
 	each one pushes, and where their stories are. Written for people first and readable as plain Markdown by
 	agents too. Set in the Editorial.
 -->
@@ -10,11 +10,11 @@
 	import { ADD_FLOW, MODELS_FLOW, SETTINGS_FLOW, SETTINGS_TOOLS_FLOW } from './flows';
 </script>
 
-<p class="kicker">Transformers Chat &middot; Mobile</p>
+<p class="kicker">Transformers UI &middot; Mobile</p>
 
 # Mobile flows
 
-<p class="lead">On a phone, Transformers Chat keeps the chat on screen and opens everything else as a <strong>sheet</strong>: a panel that rises from the bottom, with a round key in its corner and pages that slide in from the right. This page says what opens each sheet and where its pages lead.</p>
+<p class="lead">On a phone, Transformers UI keeps the chat on screen and opens everything else as a <strong>sheet</strong>: a panel that rises from the bottom, with a round key in its corner and pages that slide in from the right. This page says what opens each sheet and where its pages lead.</p>
 
 ## The rules
 
@@ -28,7 +28,7 @@
 
 The sidebar slides in from the left. Search is a round key across from the logo. Two keys stay pinned under the conversations: **Settings** on the left and **New chat**, the one primary button, on the right. The conversations scroll and fade out above them.
 
-Story: `Transformers Chat/Navigation/SidebarNavigation`.
+Story: `Transformers UI/Navigation/SidebarNavigation`.
 
 ## Settings
 
@@ -44,7 +44,7 @@ The first page has the theme as three tiles, then one row per section. A section
 
 A row with a switch at its end has two targets: the row opens the page, the switch turns the group or the tool on and off without opening it.
 
-Stories: `Transformers Chat/Settings/SettingsSheet`.
+Stories: `Transformers UI/Settings/SettingsSheet`.
 
 ## Add to chat
 
@@ -54,7 +54,7 @@ Stories: `Transformers Chat/Settings/SettingsSheet`.
 
 The sheet is as tall as its menu, and the pages pushed over it keep that height so it does not jump. Files and the camera keep the sheet open while the system picker is up and close it once files arrive. Tools show how many are on, as `4/9`.
 
-Stories: `Transformers Chat/Chat/ChatForm/ChatFormActionAddDrawer`.
+Stories: `Transformers UI/Chat/ChatForm/ChatFormActionAddDrawer`.
 
 ## Model picker
 
@@ -64,7 +64,7 @@ Stories: `Transformers Chat/Chat/ChatForm/ChatFormActionAddDrawer`.
 
 The sheet opens short, with up to six models: the chat's, the one that transcribes dictation, then the loaded, favorite and recent ones. A tap switches the chat to a model and loads it if need be. Holding a row opens its menu: Unload, Use for dictation on a model that hears (Keep for dictation on the one picked automatically, Pick dictation model automatically on the one chosen), or More details over the sheet. The search stays at the sheet's foot, under the reasoning effort, and shows its results in place at full height.
 
-Stories: `Transformers Chat/Models/ModelsSelectorSheet`.
+Stories: `Transformers UI/Models/ModelsSelectorSheet`.
 
 ## Building a sheet
 

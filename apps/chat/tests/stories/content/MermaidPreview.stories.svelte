@@ -15,7 +15,7 @@
 		parameters: {
 			layout: 'fullscreen'
 		},
-		title: 'Transformers Chat/Content/MermaidPreview'
+		title: 'App/Content/MermaidPreview'
 	});
 
 	// the diagram's transform: where its top left corner is, and its scale

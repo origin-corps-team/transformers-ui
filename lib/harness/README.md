@@ -1,6 +1,6 @@
 # @origin-corps-team/transformers-harness
 
-Transformers Harness, the agentic loop of Transformers Chat, as a package: it streams a turn, runs the tools the model called, gives it the results, and repeats until the model answers without a tool call. It is headless TypeScript with no UI, no DOM and no dependencies, so the same loop runs in a browser, in Node and in a worker. It lives in transformers at `ui/lib/harness`.
+Transformers Harness, the agentic loop of Transformers UI, as a package: it streams a turn, runs the tools the model called, gives it the results, and repeats until the model answers without a tool call. It is headless TypeScript with no UI, no DOM and no dependencies, so the same loop runs in a browser, in Node and in a worker. It lives in transformers at `ui/lib/harness`.
 
 It talks to transformers-server's chat completions endpoint (`/v1/chat/completions`) and reads the timings and prompt progress transformers-server adds.
 
@@ -65,7 +65,7 @@ describeToolActivity(steps, true);                                            //
 
 ## What the app keeps
 
-Transformers Chat (`ui/apps/chat`) is the first app on it. Its agentic store gives the harness:
+Transformers UI (`ui/apps/chat`) is the first app on it. Its agentic store gives the harness:
 
 - **An inference client:** its own chat service, which knows the servers, the settings and how to resume a stream.
 - **The tools:** built-in tools, transformers-server tools and MCP tools, each behind the permission gate.
@@ -80,4 +80,4 @@ npm test          # unit tests
 npm run prepack   # build dist/ and lint the package
 ```
 
-Transformers Chat does not need a build of this package: it compiles `src/` directly, through the `@origin-corps-team/transformers-harness` alias in its `vite.config.ts`.
+Transformers UI does not need a build of this package: it compiles `src/` directly, through the `@origin-corps-team/transformers-harness` alias in its `vite.config.ts`.

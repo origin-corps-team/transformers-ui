@@ -10,7 +10,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Actions/ActionIconCopyToClipboard'
+		title: 'App/Actions/ActionIconCopyToClipboard'
 	});
 </script>
 

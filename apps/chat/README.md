@@ -1,6 +1,6 @@
-# Transformers Chat
+# Transformers UI
 
-Transformers Chat is the chat app for transformers: a web interface for transformers-server, built with SvelteKit on [Transformers UI](../../lib/ui/README.md) (`@origin-corps-team/transformers-ui`), the design system in `ui/lib/ui`. transformers-server embeds it, and `npx transformers-chat` runs it anywhere.
+Transformers UI is the chat app for transformers: a web interface for transformers-server, built with SvelteKit on [Transformers UI](../../lib/ui/README.md) (`@origin-corps-team/transformers-ui`), the design system in `ui/lib/ui`. transformers-server embeds it, and `npx @origin-corps-team/transformers-ui-app` runs it anywhere.
 
 It works with a transformers-server in either mode: **MODEL** (one model) or **ROUTER** (many models, loaded and unloaded on demand).
 
@@ -16,13 +16,13 @@ It works with a transformers-server in either mode: **MODEL** (one model) or **R
 
 ## Run it with npx
 
-Transformers Chat is published to npm as [`@origin-corps-team/transformers-chat`](https://www.npmjs.com/package/@origin-corps-team/transformers-chat), with [`transformers-chat`](https://www.npmjs.com/package/transformers-chat) as its short name. It serves the prebuilt app as static files on localhost, or writes them to a folder for any static file server (see [Self-hosting](#self-hosting)); it brings no server and no models of its own. It needs Node.js 20 or later.
+Transformers UI is published to npm as [`@origin-corps-team/transformers-ui-app`](https://www.npmjs.com/package/@origin-corps-team/transformers-ui-app), with [`@origin-corps-team/transformers-ui-cli`](https://www.npmjs.com/package/@origin-corps-team/transformers-ui-cli) as its short `transformers-ui` command. It serves the prebuilt app as static files on localhost, or writes them to a folder for any static file server (see [Self-hosting](#self-hosting)); it brings no server and no models of its own. It needs Node.js 20 or later.
 
 ```bash
-npx @origin-corps-team/transformers-chat                                 # serve it on http://127.0.0.1:3000 for transformers-server on :9931
-npx @origin-corps-team/transformers-chat --server http://localhost:8080  # for a transformers-server elsewhere
-npx transformers-chat --host 0.0.0.0 --no-open                  # by its short name, reachable from other devices
-npx transformers-chat build                                     # write the static app to ./transformers-chat instead
+npx @origin-corps-team/transformers-ui-app                              # serve it on http://127.0.0.1:3000 for transformers-server on :9931
+npx @origin-corps-team/transformers-ui-app --server http://localhost:8080 # for a transformers-server elsewhere
+npx transformers-ui --host 0.0.0.0 --no-open                    # the short command, reachable from other devices
+npx transformers-ui build                                       # write the static app to ./transformers-ui-app instead
 ```
 
 | Flag                              | Default     | What it does                                                                                |
@@ -33,13 +33,13 @@ npx transformers-chat build                                     # write the stat
 | `--open` / `--no-open`            | open        | Opens the default browser once it listens                                                   |
 | `-v`, `--version`, `-h`, `--help` |             | As usual                                                                                    |
 
-The bare command is the documented form; `start` is accepted as an alias for it. `build` takes `--out <dir>` (default `./transformers-chat`) and `--force`, which lets it write into a folder that is not empty.
+The bare command is the documented form; `start` is accepted as an alias for it. `build` takes `--out <dir>` (default `./transformers-ui-app`) and `--force`, which lets it write into a folder that is not empty.
 
 How it works: the CLI only serves the files of `dist`, with transformers-server's headers for the UI (`index.html` cross-origin isolated, the PWA files revalidated, hashed assets cached for good), and forwards nothing. The browser talks to the transformers-server named with `--server` directly, so transformers-server's own rules apply: start it with `--cors-origins http://127.0.0.1:3000` (the address you open) when it restricts origins, as it does with tools or MCP enabled, and with `--api-key` when it is reachable from the LAN. An `http://` page like this one can reach a plain `http://` transformers-server on the LAN, which an `https://` page cannot.
 
 ## Self-hosting
 
-The app is static and uses relative paths and a hash router, so any static host can serve it at any path. `npx @origin-corps-team/transformers-chat build --out <dir>` writes the files (as does `npm run build` here, to `dist`); serve them with any static file server, for example `npx http-server transformers-chat -p 3000`. Send the headers listed above with `index.html` and the PWA files, so the app behaves as it does under transformers-server (see [Cross-origin isolation](#cross-origin-isolation)).
+The app is static and uses relative paths and a hash router, so any static host can serve it at any path. `npx @origin-corps-team/transformers-ui-app build --out <dir>` writes the files (as does `npm run build` here, to `dist`); serve them with any static file server, for example `npx http-server transformers-ui-app -p 3000`. Send the headers listed above with `index.html` and the PWA files, so the app behaves as it does under transformers-server (see [Cross-origin isolation](#cross-origin-isolation)).
 
 The app reaches the transformers-server on its own origin by default (transformers-server serves it with `--path`, or your reverse proxy puts the API next to the files). To host it apart from transformers-server, name the server in `config.json`, the file next to `index.html`:
 
@@ -47,7 +47,7 @@ The app reaches the transformers-server on its own origin by default (transforme
 { "server": "http://localhost:8080" }
 ```
 
-`npx transformers-chat build --server <url>` writes that file, and `npx transformers-chat` answers it without one, with `--server <url>` or else transformers-server's default port on the host the page is opened from. The app reads it on every start, past its caches, so a host can change it without a new build. That transformers-server needs `--cors-origins` for the app's address when it restricts origins.
+`npx transformers-ui build --server <url>` writes that file, and `npx transformers-ui` answers it without one, with `--server <url>` or else transformers-server's default port on the host the page is opened from. The app reads it on every start, past its caches, so a host can change it without a new build. That transformers-server needs `--cors-origins` for the app's address when it restricts origins.
 
 ## Features
 
@@ -85,10 +85,10 @@ Locally the browser tests run in your installed Google Chrome; CI uses Playwrigh
 
 ## Architecture
 
-Transformers Chat is the first app on Transformers UI, and the reference for the line between library and app: **Transformers UI draws and handles interaction, the app decides what happens.**
+Transformers UI is the first app on Transformers UI, and the reference for the line between library and app: **Transformers UI draws and handles interaction, the app decides what happens.**
 
 - **In Transformers UI:** components, design tokens, fonts and surfaces, and the logic inside them (keyboard navigation, validation as you type, formatting a file size). Components take data in and report what the user did out.
-- **In Transformers Chat:** talking to transformers-server, storing conversations, the agentic loop and its tool permissions, MCP servers, managing models, settings.
+- **In Transformers UI:** talking to transformers-server, storing conversations, the agentic loop and its tool permissions, MCP servers, managing models, settings.
 
 The app imports the library as `@origin-corps-team/transformers-ui/ui/<name>` and compiles its sources in its own build, with no install of the library (see `scripts/vite-plugin-transformers-ui.ts`). Data flows one way, through these layers:
 
@@ -161,9 +161,9 @@ transformers-server serves the UI with `Cross-Origin-Embedder-Policy: require-co
 
 `npm run build` generates the PWA icons, bundles the app with Vite and writes it to `dist/` (or to `TRANSFORMERS_UI_OUT_DIR`) as static files: `index.html`, one JS and one CSS bundle under `_app/`, the service worker, the web manifest and `build.json` with the version (`TRANSFORMERS_BUILD_NUMBER`, `b0000` locally). Paths are relative and routing uses the URL hash, so `dist` works from any path.
 
-transformers-server embeds it: when transformers-server is built, `scripts/ui-assets.cmake` takes `ui/apps/chat/dist` if it exists, runs `npm run build` if `TRANSFORMERS_BUILD_UI` is on, or downloads the release's prebuilt `dist.tar.gz` from Hugging Face, and compiles every file into the binary. The same `dist` is what `npx @origin-corps-team/transformers-chat` serves.
+transformers-server embeds it: when transformers-server is built, `scripts/ui-assets.cmake` takes `ui/apps/chat/dist` if it exists, runs `npm run build` if `TRANSFORMERS_BUILD_UI` is on, or downloads the release's prebuilt `dist.tar.gz` from Hugging Face, and compiles every file into the binary. The same `dist` is what `npx @origin-corps-team/transformers-ui-app` serves.
 
-**Plain chat and agent mode.** Transformers Chat is a plain chat, a message and its reply with reasoning when the model gives it, unless transformers-server offers the agentic features: its built-in tools or its proxy, which `transformers-server --agent` turns on together. `transformers-server --ui-agent` turns agent mode on with neither: the model gets only the tools that run in the browser, and MCP servers the browser reaches itself. The app reads this from `/props` and `/tools`. With them it adds transformers-server's tools, the working folder and the Agent settings. A plain chat still runs the agentic loop for the tools that run in the browser, and for the MCP servers' while Enable MCP is on, with the tools menu and the Tools settings for them. Tool calls in earlier conversations still display.
+**Plain chat and agent mode.** Transformers UI is a plain chat, a message and its reply with reasoning when the model gives it, unless transformers-server offers the agentic features: its built-in tools or its proxy, which `transformers-server --agent` turns on together. `transformers-server --ui-agent` turns agent mode on with neither: the model gets only the tools that run in the browser, and MCP servers the browser reaches itself. The app reads this from `/props` and `/tools`. With them it adds transformers-server's tools, the working folder and the Agent settings. A plain chat still runs the agentic loop for the tools that run in the browser, and for the MCP servers' while Enable MCP is on, with the tools menu and the Tools settings for them. Tool calls in earlier conversations still display.
 
 **Chat-only build.** `VITE_PUBLIC_AGENTIC=false npm run build` builds an app that is a plain chat for every server, and `npm run dev:chat-only` runs the dev server the same way. Transformers Harness's loop is left out of its bundle.
 
@@ -175,8 +175,8 @@ ui/apps/chat/
 │   ├── lib/              # components, hooks, stores, services, types, utils, constants, enums
 │   ├── routes/           # SvelteKit routes
 │   └── service-worker/   # the PWA's service worker
-├── bin/, cli/            # the npx transformers-chat command and its server
-├── alias/                # the transformers-chat npm package, the short name
+├── bin/, cli/            # the transformers-ui-app command and its server
+├── alias/                # the transformers-ui-cli npm package, its short command
 ├── scripts/              # Vite plugins and build scripts
 ├── static/               # static assets
 └── tests/                # unit, client and end-to-end tests, and the Storybook stories
@@ -184,14 +184,14 @@ ui/apps/chat/
 
 ## Publishing to npm
 
-Two packages go out with the same version: `@origin-corps-team/transformers-chat`, which carries the app and the CLI, and `transformers-chat` (in `alias/`), which depends on it and only forwards to its CLI so that `npx transformers-chat` works. A unit test (`tests/unit/cli.test.ts`) fails when their versions drift apart.
+Two packages go out with the same version: `@origin-corps-team/transformers-ui-app`, which carries the app and the CLI, and `@origin-corps-team/transformers-ui-cli` (in `alias/`), which depends on it and only forwards to its CLI so that `npx transformers-ui` works. A unit test (`tests/unit/cli.test.ts`) fails when their versions drift apart.
 
 The version is set by hand and CI publishes it, as for `@origin-corps-team/transformers-ui` (see [Releases](../../README.md#releases)). To release, bump the version in the PR that should ship it:
 
 ```bash
 cd ui/apps/chat
 npm version <version> --no-git-tag-version
-# then set the same version, and the same @origin-corps-team/transformers-chat dependency, in alias/package.json
+# then set the same version, and the same @origin-corps-team/transformers-ui-app dependency, in alias/package.json
 ```
 
 Once that reaches `master`, [`ui-chat-publish.yml`](../../../.github/workflows/ui-chat-publish.yml) builds `dist`, checks that the package holds `dist/index.html` and no source maps, and publishes both packages with npm trusted publishing. A version npm already has publishes nothing, and a PR that changes the packages gets a dry run.
@@ -201,7 +201,7 @@ To try a package before it is published:
 ```bash
 npm run build
 npm pack
-npx ./origin-corps-team-transformers-chat-<version>.tgz
+npx ./origin-corps-team-transformers-ui-app-<version>.tgz
 ```
 
 Build right before packing: the package carries whatever is in `dist`, and this folder's `.npmrc` sets `ignore-scripts`, so npm runs no lifecycle script such as `prepack` that could build it for you.

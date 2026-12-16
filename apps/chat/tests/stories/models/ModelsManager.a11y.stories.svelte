@@ -10,7 +10,7 @@
 			layout: 'centered'
 		},
 		tags: ['!dev'],
-		title: 'Transformers Chat/Models/ModelsManager/Accessibility'
+		title: 'App/Models/ModelsManager/Accessibility'
 	});
 
 	const option: ModelOption = {

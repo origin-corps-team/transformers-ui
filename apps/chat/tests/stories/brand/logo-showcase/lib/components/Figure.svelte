@@ -80,14 +80,14 @@
 		display: grid;
 		gap: 2px;
 		font:
-			400 14px / 1.5 'Transformers Sans',
+			400 14px / 1.5 'OriginSans',
 			var(--body);
 		color: var(--l-muted);
 	}
 	strong {
 		color: var(--l-ink);
 		font:
-			600 15px / normal 'Transformers Sans',
+			600 15px / normal 'OriginSans',
 			var(--body);
 	}
 	.step {
@@ -179,7 +179,7 @@
 	}
 	svg :global(.note) {
 		font:
-			500 30px 'Transformers Sans',
+			500 30px 'OriginSans',
 			var(--body);
 		fill: var(--l-ink);
 	}

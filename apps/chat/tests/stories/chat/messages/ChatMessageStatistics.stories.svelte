@@ -11,7 +11,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Chat/ChatMessages/ChatMessageStatistics'
+		title: 'App/Chat/ChatMessages/ChatMessageStatistics'
 	});
 
 	const stats = {

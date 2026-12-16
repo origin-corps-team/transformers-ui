@@ -22,7 +22,7 @@ export const SMALL_SVG = render(`flowchart TD
     A[Prompt] --> B[Answer]`).svg;
 
 export const SEQUENCE_SVG = render(`sequenceDiagram
-    participant C as Transformers Chat
+    participant C as Transformers UI
     participant S as transformers-server
     C->>S: POST /v1/chat/completions
     S-->>C: data: {"choices":[...]}

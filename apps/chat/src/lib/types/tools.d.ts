@@ -89,7 +89,7 @@ export interface EditFileTitleMeta {
 /**
  * A command transformers-server keeps running for one conversation after the tool call
  * that started it returned, as its routes answer it (`tools/server/README-dev.md`).
- * The server owns the list; Transformers Chat only reads it.
+ * The server owns the list; Transformers UI only reads it.
  */
 export interface BackgroundTask {
 	/** the server's id of the command: the call that started it and the task it became share it */

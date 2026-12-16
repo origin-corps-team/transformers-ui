@@ -10,7 +10,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Chat/ChatMessages/ChatMessageUserPending'
+		title: 'App/Chat/ChatMessages/ChatMessageUserPending'
 	});
 
 	const props = {

@@ -9,7 +9,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Chat/ChatForm/ChatFormActionSubmit'
+		title: 'App/Chat/ChatForm/ChatFormActionSubmit'
 	});
 </script>
 

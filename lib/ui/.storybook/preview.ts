@@ -22,7 +22,7 @@ const preview: Preview = {
 		},
 
 		options: {
-			// the package's own sections, in the order Transformers Chat's Storybook (ui/apps/chat) shows them under Transformers UI:
+			// the package's own sections, in the order Transformers UI's Storybook (ui/apps/chat) shows them under Transformers UI:
 			// the foundations, the base components, the app components, then the Model UI and the mockups
 			storySort: {
 				order: [

@@ -10,7 +10,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Servers/ServerSplash'
+		title: 'App/Servers/ServerSplash'
 	});
 </script>
 

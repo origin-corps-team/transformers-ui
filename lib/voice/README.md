@@ -1,6 +1,6 @@
 # @origin-corps-team/transformers-voice
 
-Transformers Voice, the voice input of Transformers Chat, as a package: it records the microphone, shows its level as it goes, and
+Transformers Voice, the voice input of Transformers UI, as a package: it records the microphone, shows its level as it goes, and
 turns speech into text through transformers-server, live while the user speaks and once more over the whole recording when
 they stop. It also writes dictated text into a text field around what the user types. It has no UI and no
 dependencies; Transformers UI (`@origin-corps-team/transformers-ui/voice`) draws the voice parts. It lives in transformers at `ui/lib/voice`.
@@ -54,7 +54,7 @@ In a Svelte app, `VoiceRecorder` from `@origin-corps-team/transformers-voice/sve
 
 ## What the app keeps
 
-Transformers Chat (`ui/apps/chat`) is the first app on it. It keeps:
+Transformers UI (`ui/apps/chat`) is the first app on it. It keeps:
 
 - **The server and settings:** `VoiceService` turns its Voice settings and active server into the session's options.
 - **Which model transcribes:** `resolveVoiceMode`, from the models the server has.
@@ -69,6 +69,6 @@ npm test          # unit tests
 npm run prepack   # build dist/ and lint the package
 ```
 
-Transformers Chat does not need a build of this package: it compiles `src/` directly, through the `@origin-corps-team/transformers-voice`
+Transformers UI does not need a build of this package: it compiles `src/` directly, through the `@origin-corps-team/transformers-voice`
 aliases in its `vite.config.ts` and paths in its `tsconfig.json`. Its client tests cover what needs a browser
 (recording, the recorder in a component).

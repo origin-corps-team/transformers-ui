@@ -1,4 +1,4 @@
-// Phrasing of Transformers Chat's own tools in the chat trace: the browser tools, web
+// Phrasing of Transformers UI's own tools in the chat trace: the browser tools, web
 // search and tool_search. Transformers Harness phrases transformers-server's built-in tools
 // and any other tool (see createTracePhraser).
 
@@ -19,7 +19,7 @@ export const TOOL_CALL_GROUP_MIN_CALLS = 2;
 /** Status shown while a reply waits on the server and no finer status is known. */
 export const REPLY_STATUS_FALLBACK = 'Processing...';
 
-/** Transformers Chat's browser tools; transformers-server's tools are phrased by Transformers Harness. */
+/** Transformers UI's browser tools; transformers-server's tools are phrased by Transformers Harness. */
 export const TOOL_CALL_PHRASING: Readonly<Record<string, ToolCallPhrasing>> = {
 	// its own row reads "Current time is ...", so this entry serves group titles
 	[BuiltInTool.BROWSER_GET_DATETIME]: {

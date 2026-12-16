@@ -5,7 +5,7 @@
  * asks for them: with its built-in tools or its proxy, which `--agent` turns
  * on together, or with `--ui-agent`, which offers neither and leaves the
  * tools that run in the browser and the MCP servers the browser reaches
- * itself. Without them Transformers Chat is a plain chat: no tools of transformers-server's
+ * itself. Without them Transformers UI is a plain chat: no tools of transformers-server's
  * and no agent settings, but still the tools that run in the browser, and the
  * MCP servers' while Enable MCP is on (see toolsStore.isAvailable).
  *

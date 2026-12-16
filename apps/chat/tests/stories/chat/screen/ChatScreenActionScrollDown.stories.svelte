@@ -7,7 +7,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Chat/ChatScreen/ChatScreenActionScrollDown'
+		title: 'App/Chat/ChatScreen/ChatScreenActionScrollDown'
 	});
 </script>
 

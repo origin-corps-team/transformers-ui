@@ -13,7 +13,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Voice/VoiceWaveformLive'
+		title: 'App/Voice/VoiceWaveformLive'
 	});
 
 	const frozen = Array.from({ length: 48 }, (_, index) => demoLevel(index / 20, 4));

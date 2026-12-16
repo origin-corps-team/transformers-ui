@@ -80,7 +80,7 @@
 
 <style>
 	.chapters {
-		--mono: 'Transformers Mono', ui-monospace, monospace;
+		--mono: 'OriginMono', ui-monospace, monospace;
 		position: fixed;
 		top: 50%;
 		right: clamp(16px, 2.5vw, 40px);

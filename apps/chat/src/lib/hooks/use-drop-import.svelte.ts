@@ -43,7 +43,7 @@ function isExportedConversation(item: unknown): item is ExportedConversation {
 }
 
 /**
- * Reads a dropped file as Transformers Chat exports: a settings file (a JSON object
+ * Reads a dropped file as Transformers UI exports: a settings file (a JSON object
  * with a `config` key), conversations (JSONL sessions or legacy JSON) or a ZIP
  * of conversations, which a full backup adds the settings to. Returns nothing
  * for any other file, which stays a plain file.
@@ -194,7 +194,7 @@ export function useDropImport() {
 		const rest = await importExports(Array.from(event.dataTransfer.files));
 
 		for (const file of rest) {
-			toast.error(`${file.name} is not a Transformers Chat export`);
+			toast.error(`${file.name} is not a Transformers UI export`);
 		}
 	}
 

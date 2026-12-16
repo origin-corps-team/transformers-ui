@@ -29,8 +29,8 @@ const preview: Preview = {
 
 		options: {
 			// sidebar sections: the introduction and the guidelines for agents, then the two layers as the code has them.
-			// Transformers UI is the library (ui/lib/ui): its foundations, base components, app components, Model UI and mockups.
-			// Transformers Chat is the app (ui/apps/chat): its own foundations, then one folder per src/lib/components/app/<area>,
+			// the library (ui/lib/ui) leads: its foundations, base components, app components, Model UI and mockups.
+			// the app (ui/apps/chat) follows: its own foundations, then one folder per src/lib/components/app/<area>,
 			// the full chat screen leading Chat. The brand and communications are in transformers-brand's Storybook
 			storySort: {
 				order: [
@@ -47,7 +47,7 @@ const preview: Preview = {
 						'Models',
 						'Mockups'
 					],
-					'Transformers Chat',
+					'App',
 					[
 						'Foundations',
 						['Safe areas', 'Brand'],

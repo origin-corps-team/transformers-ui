@@ -11,7 +11,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Chat/ChatForm/ChatFormPickerCommand'
+		title: 'App/Chat/ChatForm/ChatFormPickerCommand'
 	});
 
 	const common = { commands: chatCommands, isOpen: true, onClose: fn(), onSelect: fn() };

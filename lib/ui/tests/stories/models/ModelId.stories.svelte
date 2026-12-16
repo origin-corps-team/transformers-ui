@@ -4,7 +4,7 @@
 	import { defineMeta } from '@storybook/addon-svelte-csf';
 	import { ModelId, ModelOrgAvatar } from '@origin-corps-team/transformers-ui/models';
 
-	// a model's name with its badges and icons, as Transformers Chat's lists and transformers's catalog show it; the models are
+	// a model's name with its badges and icons, as Transformers UI's lists and transformers's catalog show it; the models are
 	// from transformers's catalog
 	const { Story } = defineMeta({
 		component: ModelId,

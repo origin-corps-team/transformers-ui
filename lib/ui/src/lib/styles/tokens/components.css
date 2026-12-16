@@ -15,7 +15,7 @@
 	--inset-group-background: color-mix(in oklch, var(--surface-raised) 55%, transparent);
 	--inset-group-shadow: 0 2px 8px -4px rgb(0 0 0 / calc(0.08 * var(--elevation-strength)));
 	/* a step rounder than a card, so the rows inside it (its radius less its padding, see the
-	   nested surfaces in Transformers Chat's app.css) keep soft corners */
+	   nested surfaces in Transformers UI's app.css) keep soft corners */
 	--inset-group-radius: 1rem;
 	/* a sheet's groups are rounder: they sit in a panel with the screen's own corner radius, and
 	   their rows are a finger tall. A drawer sets --inset-group-radius to this, and a finger-tall

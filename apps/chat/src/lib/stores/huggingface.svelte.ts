@@ -1,5 +1,5 @@
 /**
- * huggingFace - the Hugging Face account Transformers Chat is signed in with
+ * huggingFace - the Hugging Face account Transformers UI is signed in with
  *
  * The account, its sign-in and the upload of a trace live in @origin-corps-team/transformers-huggingface;
  * this file says who the app is. Sharing a conversation is what asks for the sign-in, so it

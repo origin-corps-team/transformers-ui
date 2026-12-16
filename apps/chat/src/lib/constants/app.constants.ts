@@ -1,4 +1,4 @@
-export const APP_NAME = import.meta.env?.VITE_PUBLIC_APP_NAME || 'Transformers Chat';
+export const APP_NAME = import.meta.env?.VITE_PUBLIC_APP_NAME || 'Transformers UI';
 
 /**
  * False in a chat-only build (`VITE_PUBLIC_AGENTIC=false`): no tools, no MCP and

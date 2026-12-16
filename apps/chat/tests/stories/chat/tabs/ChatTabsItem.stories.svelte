@@ -13,7 +13,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Chat/ChatTabs/ChatTabsItem'
+		title: 'App/Chat/ChatTabs/ChatTabsItem'
 	});
 
 	const tab = { href: RouterService.chat('conv-1'), id: 'conv-1', name: 'Rust borrow checker' };

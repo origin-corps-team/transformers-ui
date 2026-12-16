@@ -1,6 +1,6 @@
 /**
- * `npx @origin-corps-team/transformers-chat`: serves the prebuilt Transformers Chat (`dist`) as static files on
- * localhost. `npx @origin-corps-team/transformers-chat build` writes the same files to a folder instead, for any
+ * `npx @origin-corps-team/transformers-ui-app`: serves the prebuilt Transformers UI (`dist`) as static files on
+ * localhost. `npx @origin-corps-team/transformers-ui-app build` writes the same files to a folder instead, for any
  * static file server. Node built-ins only, so the published package has no dependencies: no
  * transformers-server, no models, no Vite or SvelteKit.
  *
@@ -23,7 +23,7 @@ export const DIST_DIR = join(PACKAGE_ROOT, 'dist');
 export const DEFAULTS = Object.freeze({
 	host: '127.0.0.1',
 	// the folder `build` writes to, in the current directory
-	out: 'transformers-chat',
+	out: 'transformers-ui-app',
 	// fixed, so the origin, and the chats the browser stores under it, stay the same between runs
 	port: 3000,
 	// transformers-server's own default port, on the host the app is opened from, when no --server
@@ -69,10 +69,10 @@ const MIME_TYPES = {
 const SERVE_OPTIONS = ['host', 'open', 'port'];
 const BUILD_OPTIONS = ['force', 'out'];
 
-export const USAGE = `Usage: transformers-chat [options]
-       transformers-chat build [--out <dir>] [--force]
+export const USAGE = `Usage: transformers-ui [options]
+       transformers-ui build [--out <dir>] [--force]
 
-Serves Transformers Chat on localhost as static files, or, with build, writes them to
+Serves Transformers UI on localhost as static files, or, with build, writes them to
 a folder for any HTTP server. The browser talks to transformers-server directly: name
 it with --server, and start it with --cors-origins set to this page's address
 when it restricts origins.
@@ -93,10 +93,10 @@ Build options:
   --force          write into a folder that is not empty
 
 Examples:
-  npx @origin-corps-team/transformers-chat
-  npx @origin-corps-team/transformers-chat --server http://localhost:8080
-  npx @origin-corps-team/transformers-chat --host 0.0.0.0 --port 3000 --no-open
-  npx @origin-corps-team/transformers-chat build --out ./public --server https://llm.example.com`;
+  npx transformers-ui
+  npx transformers-ui --server http://localhost:8080
+  npx transformers-ui --host 0.0.0.0 --port 3000 --no-open
+  npx transformers-ui build --out ./public --server https://llm.example.com`;
 
 /** The version in this package's package.json. */
 export function packageVersion() {
@@ -378,7 +378,7 @@ export async function main(argv) {
 	try {
 		options = parseCliArgs(argv);
 	} catch (error) {
-		console.error(`transformers-chat: ${error instanceof Error ? error.message : error}\n\n${USAGE}`);
+		console.error(`transformers-ui: ${error instanceof Error ? error.message : error}\n\n${USAGE}`);
 		process.exitCode = 2;
 
 		return;
@@ -397,7 +397,7 @@ export async function main(argv) {
 	}
 
 	if (!(await stat(join(DIST_DIR, 'index.html')).catch(() => null))) {
-		console.error(`transformers-chat: no build found in ${DIST_DIR}, run \`npm run build\` first`);
+		console.error(`transformers-ui: no build found in ${DIST_DIR}, run \`npm run build\` first`);
 		process.exitCode = 1;
 
 		return;
@@ -412,10 +412,10 @@ export async function main(argv) {
 			});
 			const shown = relative(process.cwd(), target) || '.';
 
-			console.log(`Transformers Chat ${packageVersion()} written to ${target}`);
+			console.log(`Transformers UI ${packageVersion()} written to ${target}`);
 			console.log(`Serve it with any static file server, e.g.: npx http-server ${shown}`);
 		} catch (error) {
-			console.error(`transformers-chat: ${error instanceof Error ? error.message : error}`);
+			console.error(`transformers-ui: ${error instanceof Error ? error.message : error}`);
 			process.exitCode = 1;
 		}
 
@@ -430,8 +430,8 @@ export async function main(argv) {
 
 			console.error(
 				busy
-					? `transformers-chat: port ${options.port} is in use, pick another with --port`
-					: `transformers-chat: ${error.message}`
+					? `transformers-ui: port ${options.port} is in use, pick another with --port`
+					: `transformers-ui: ${error.message}`
 			);
 			process.exitCode = 1;
 			resolve(undefined);
@@ -442,7 +442,7 @@ export async function main(argv) {
 			const shown = ['0.0.0.0', '::'].includes(options.host) ? 'localhost' : options.host;
 			const url = `http://${shown.includes(':') ? `[${shown}]` : shown}:${address.port}/`;
 
-			console.log(`Transformers Chat ${packageVersion()} on ${url}`);
+			console.log(`Transformers UI ${packageVersion()} on ${url}`);
 
 			console.log(
 				`Talking to transformers-server on ${options.server || `port ${DEFAULTS.serverPort}, pick another with --server`}`

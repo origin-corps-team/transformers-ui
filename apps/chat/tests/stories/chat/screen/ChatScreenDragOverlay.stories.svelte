@@ -7,7 +7,7 @@
 		parameters: {
 			layout: 'fullscreen'
 		},
-		title: 'Transformers Chat/Chat/ChatScreen/ChatScreenDragOverlay'
+		title: 'App/Chat/ChatScreen/ChatScreenDragOverlay'
 	});
 </script>
 

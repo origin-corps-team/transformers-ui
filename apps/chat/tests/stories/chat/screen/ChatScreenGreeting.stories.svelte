@@ -8,7 +8,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Chat/ChatScreen/ChatScreenGreeting'
+		title: 'App/Chat/ChatScreen/ChatScreenGreeting'
 	});
 
 	function seedAudio(audio: boolean) {

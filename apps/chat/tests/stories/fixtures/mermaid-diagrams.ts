@@ -21,7 +21,7 @@ The same exchange over time:
 
 ${fence}mermaid
 sequenceDiagram
-    participant C as Transformers Chat
+    participant C as Transformers UI
     participant S as transformers-server
     C->>S: POST /v1/chat/completions
     S-->>C: data: {"choices":[...]}

@@ -1,7 +1,7 @@
 import { getContext, setContext } from 'svelte';
 
 export interface DropImportContext {
-	/** Imports the dropped files that are Transformers Chat exports and returns the ones that are not. */
+	/** Imports the dropped files that are Transformers UI exports and returns the ones that are not. */
 	importExports: (files: File[]) => Promise<File[]>;
 }
 

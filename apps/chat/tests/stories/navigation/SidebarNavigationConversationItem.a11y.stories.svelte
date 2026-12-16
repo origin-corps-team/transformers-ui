@@ -17,7 +17,7 @@
 			layout: 'centered'
 		},
 		tags: ['!dev'],
-		title: 'Transformers Chat/Navigation/SidebarNavigationConversationItem/Accessibility'
+		title: 'App/Navigation/SidebarNavigationConversationItem/Accessibility'
 	});
 </script>
 

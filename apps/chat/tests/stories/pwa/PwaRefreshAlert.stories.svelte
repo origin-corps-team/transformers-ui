@@ -8,7 +8,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/PWA/PwaRefreshAlert'
+		title: 'App/PWA/PwaRefreshAlert'
 	});
 </script>
 

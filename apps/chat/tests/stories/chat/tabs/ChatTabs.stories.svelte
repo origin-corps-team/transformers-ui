@@ -10,7 +10,7 @@
 		parameters: {
 			layout: 'fullscreen'
 		},
-		title: 'Transformers Chat/Chat/ChatTabs/ChatTabs'
+		title: 'App/Chat/ChatTabs/ChatTabs'
 	});
 
 	const chatRoute = (id: string) => ({

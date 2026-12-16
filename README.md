@@ -10,7 +10,7 @@ The UI of transformers: the packages in `lib` and the apps built on them.
 │   ├── demo/         @origin-corps-team/transformers-demo: scripted demo videos for PRs and docs
 │   └── huggingface/  @origin-corps-team/transformers-huggingface: a Hugging Face account, and sharing to it
 └── apps/
-    └── chat/       Transformers Chat, the chat app that transformers-server serves
+    └── chat/       Transformers UI, the chat app that transformers-server serves
 ```
 
 - [`lib/ui`](lib/ui/README.md) draws the parts and handles interaction, with no business logic. It is built with
@@ -29,12 +29,12 @@ The UI of transformers: the packages in `lib` and the apps built on them.
   this repo compile its sources too. It is not published yet.
 - [`apps/chat`](apps/chat/README.md) talks to transformers-server, stores conversations and runs the agentic loop through the
   harness. CMake builds it into transformers-server (see `scripts/ui-assets.cmake`), and it is published to npm as
-  `@origin-corps-team/transformers-chat` (with `transformers-chat` as its short name), so `npx transformers-chat` runs it against any transformers-server.
+  `@origin-corps-team/transformers-ui-app` (with `@origin-corps-team/transformers-ui-cli` as its short `transformers-ui` command), so `npx transformers-ui` runs it against any transformers-server.
 
 Each folder is its own npm package with its own `package-lock.json`: run `npm ci` in the one you work on. Building,
 checking and testing `apps/chat` needs no install in `lib/ui`, `lib/voice`, `lib/harness` or `lib/demo`.
 
-The split between library and app is not finished. Transformers Chat takes its tokens, fonts, surfaces and base components
+The split between library and app is not finished. The app takes its tokens, fonts, surfaces and base components
 from `lib/ui`, but still has its own versions of what the library holds above those (ActionIcon, SearchInput, Logo,
 SyntaxHighlightedCode and the Model UI), and `DESIGN.md`, `BRAND.md` and the full Storybook still sit beside the app.
 
@@ -45,14 +45,14 @@ The npm packages are versioned by hand, with semver, and published by CI:
 | Package | Version in | Published by |
 | --- | --- | --- |
 | `@origin-corps-team/transformers-ui` | `lib/ui/package.json` | `ui-lib-publish.yml` (upstream CI; not yet present in this repo) |
-| `@origin-corps-team/transformers-chat` and `transformers-chat` | `apps/chat/package.json` and `apps/chat/alias/package.json`, always the same | `ui-chat-publish.yml` (upstream CI; not yet present in this repo) |
+| `@origin-corps-team/transformers-ui-app` and `@origin-corps-team/transformers-ui-cli` | `apps/chat/package.json` and `apps/chat/alias/package.json`, always the same | `ui-chat-publish.yml` (upstream CI; not yet present in this repo) |
 
 To release, bump the version in the PR that should ship the change: a patch for fixes, a minor for new or changed
 features or API while the version is 0.x. When that PR reaches `master` with a version npm does not have yet, the
 workflow builds the package and publishes it; any other commit publishes nothing. A version lower than the one on npm
 fails the run.
 
-Transformers Chat as bundled in transformers-server is not versioned this way: it ships in every transformers release, as `b<build>`.
+The app as bundled in transformers-server is not versioned this way: it ships in every transformers release, as `b<build>`.
 
 ## Provenance
 

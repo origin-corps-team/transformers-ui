@@ -10,7 +10,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Chat/ChatForm/ChatFormInput'
+		title: 'App/Chat/ChatForm/ChatFormInput'
 	});
 
 	const common = {

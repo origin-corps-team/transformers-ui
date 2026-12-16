@@ -9,7 +9,7 @@
 	const { Story } = defineMeta({
 		component: GlassKey,
 		parameters: { layout: 'fullscreen' },
-		title: 'Transformers Chat/Actions/GlassKey'
+		title: 'App/Actions/GlassKey'
 	});
 
 	const LINES = Array.from(

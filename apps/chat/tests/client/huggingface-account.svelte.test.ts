@@ -8,7 +8,7 @@ import { huggingFace } from '#lib/stores/huggingface.svelte.ts';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 // the sign-in itself is tested in ui/lib/huggingface; these cover what the account does around
-// it, as Transformers Chat sets it up
+// it, as Transformers UI sets it up
 
 const HF_OAUTH_LOCALSTORAGE_KEY = [STORAGE_APP_NAME, HF_STORAGE_KEY_OAUTH].join(
 	HF_STORAGE_KEY_SEPARATOR
@@ -100,7 +100,7 @@ afterEach(() => {
 	huggingFace.signOut();
 });
 
-describe('the Hugging Face account of Transformers Chat', () => {
+describe('the Hugging Face account of Transformers UI', () => {
 	it('signs in with Hugging Face, then checks who signed in and lists their datasets', async () => {
 		mockHub();
 
@@ -264,11 +264,11 @@ describe('the Hugging Face account of Transformers Chat', () => {
 			await huggingFace.signIn('hf_good');
 			await vi.waitFor(() => expect(huggingFace.datasets).toHaveLength(3));
 
-			expect(huggingFace.newDatasetStart).toBe(`${owner}/transformers-chat-traces`);
+			expect(huggingFace.newDatasetStart).toBe(`${owner}/transformers-ui-traces`);
 
 			huggingFace.datasets = [
 				...huggingFace.datasets,
-				{ id: `${owner}/transformers-chat-traces`, isPrivate: false }
+				{ id: `${owner}/transformers-ui-traces`, isPrivate: false }
 			];
 
 			expect(huggingFace.newDatasetStart).toBe(`${owner}/`);

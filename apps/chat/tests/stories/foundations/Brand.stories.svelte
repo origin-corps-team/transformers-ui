@@ -9,7 +9,7 @@
 			controls: { disable: true },
 			layout: 'fullscreen'
 		},
-		title: 'Transformers Chat/Foundations/Brand'
+		title: 'App/Foundations/Brand'
 	});
 </script>
 

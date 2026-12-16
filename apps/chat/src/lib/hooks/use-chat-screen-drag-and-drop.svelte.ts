@@ -2,7 +2,7 @@
  * Drag-and-drop state machine for the ChatScreen.
  *
  * Tracks pointer enter/leave nesting so the overlay stays visible while the
- * cursor traverses child elements. Dropped Transformers Chat exports go to the
+ * cursor traverses child elements. Dropped Transformers UI exports go to the
  * importer; the other files go either to the active message-edit handler (if
  * a message is being edited) or to the caller's onDrop callback. Every drag
  * event stops here, so the app-wide import overlay stays out of the chat.

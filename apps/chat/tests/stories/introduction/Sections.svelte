@@ -10,8 +10,8 @@
 	const ICONS: Record<string, typeof BookOpen> = {
 		Agents: Bot,
 		Introduction: BookOpen,
-		'Transformers Chat': MessageSquare,
-		'Transformers UI': LayoutGrid
+		App: LayoutGrid,
+		'Transformers UI': MessageSquare
 	};
 
 	const sections = STORYBOOK_SECTIONS.map((section) => ({

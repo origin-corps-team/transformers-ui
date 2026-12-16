@@ -1,6 +1,6 @@
-# Transformers Chat demo videos
+# Transformers UI demo videos
 
-Transformers Chat's fixtures for the demo harness in [`ui/lib/demo`](../../../lib/demo/README.md), which records, renders and publishes the videos. Setup, PR and docs recording, the `demo.*` API and the render are described there; this folder sets the scene for Chat.
+Transformers UI's fixtures for the demo harness in [`ui/lib/demo`](../../../lib/demo/README.md), which records, renders and publishes the videos. Setup, PR and docs recording, the `demo.*` API and the render are described there; this folder sets the scene for Chat.
 
 ```text
 demo/
@@ -31,7 +31,7 @@ Scripts get `test` and `expect` from `helpers.ts` without importing them. Use `t
 
 ### Storybook stories
 
-`test.use({ story: 'ui-forms-switch--default' })` records a Storybook story (the id from its `?path=/story/<id>` URL) instead of Transformers Chat, from the Storybook that `DEMO_STORYBOOK` adds to the servers: `ui` for Transformers UI (`ui/lib/ui`), `chat` for Transformers Chat's. It runs on `DEMO_STORYBOOK_PORT` (default `:6007`). A small component reads better at a smaller `viewport` than zoomed in.
+`test.use({ story: 'ui-forms-switch--default' })` records a Storybook story (the id from its `?path=/story/<id>` URL) instead of Transformers UI, from the Storybook that `DEMO_STORYBOOK` adds to the servers: `ui` for Transformers UI (`ui/lib/ui`), `chat` for Transformers UI's. It runs on `DEMO_STORYBOOK_PORT` (default `:6007`). A small component reads better at a smaller `viewport` than zoomed in.
 
 ```bash
 DEMO_STORYBOOK=ui npm run demo:record -- demo/<name>

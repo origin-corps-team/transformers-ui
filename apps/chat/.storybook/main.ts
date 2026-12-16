@@ -5,8 +5,8 @@ import { fileURLToPath } from 'url';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
 // Transformers UI's stories live with the library (ui/lib/ui/tests/stories), which runs and tests them in its own
-// Storybook; this one shows them too, under Transformers UI, next to Transformers Chat's own. The library's front page stays its own.
-// Transformers Chat's stories take the helpers they share with the library's (the Editorial, the state gallery) from there
+// Storybook; this one shows them too, under Transformers UI, next to Transformers UI's own. The library's front page stays its own.
+// Transformers UI's stories take the helpers they share with the library's (the Editorial, the state gallery) from there
 // too, as $transformers-ui-stories/..., which tsconfig.json maps for TypeScript
 const TRANSFORMERS_UI_STORIES = resolve(__dirname, '../../../lib/ui/tests/stories');
 

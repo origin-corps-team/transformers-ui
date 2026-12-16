@@ -9,7 +9,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Dialogs/DialogConfirmation'
+		title: 'App/Dialogs/DialogConfirmation'
 	});
 </script>
 

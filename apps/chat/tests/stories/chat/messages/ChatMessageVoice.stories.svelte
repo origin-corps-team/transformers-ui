@@ -14,7 +14,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Chat/ChatMessages/ChatMessageVoice'
+		title: 'App/Chat/ChatMessages/ChatMessageVoice'
 	});
 
 	const TRANSCRIPT =

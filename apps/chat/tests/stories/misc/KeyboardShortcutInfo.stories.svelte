@@ -10,7 +10,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/Misc/KeyboardShortcutInfo'
+		title: 'App/Misc/KeyboardShortcutInfo'
 	});
 </script>
 

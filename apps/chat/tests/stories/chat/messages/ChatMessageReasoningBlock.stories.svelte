@@ -15,7 +15,7 @@
 		parameters: {
 			layout: 'padded'
 		},
-		title: 'Transformers Chat/Chat/ChatMessages/ChatMessageReasoningBlock'
+		title: 'App/Chat/ChatMessages/ChatMessageReasoningBlock'
 	});
 </script>
 

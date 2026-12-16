@@ -10,7 +10,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/MCP/McpServerCard'
+		title: 'App/MCP/McpServerCard'
 	});
 
 	const handlers = {

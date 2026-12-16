@@ -8,7 +8,7 @@
 		parameters: {
 			layout: 'centered'
 		},
-		title: 'Transformers Chat/MCP/McpConnectionLogs'
+		title: 'App/MCP/McpConnectionLogs'
 	});
 </script>
 
