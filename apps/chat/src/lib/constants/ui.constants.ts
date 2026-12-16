@@ -1,4 +1,4 @@
-import { MODEL_ICON } from './icons.constants';
+import { MODEL_ICON, QUANTIZE_ICON } from './icons.constants';
 import {
 	SHORTCUT_MODELS,
 	SHORTCUT_NEW_CHAT,
@@ -185,6 +185,12 @@ export const SIDEBAR_ACTIONS_ITEMS: DesktopIconStripItem[] = [
 		icon: MODEL_ICON,
 		keys: SHORTCUT_MODELS,
 		tooltip: 'Models'
+	},
+	{
+		action: SidebarAction.QUANTIZE,
+		activeRouteId: ROUTES.QUANTIZE,
+		icon: QUANTIZE_ICON,
+		tooltip: 'Quantize'
 	},
 	{
 		action: SidebarAction.SETTINGS,

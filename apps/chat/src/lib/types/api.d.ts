@@ -309,6 +309,32 @@ export interface ApiTransformersServerProps {
 	ui_agent?: boolean;
 }
 
+/** One live format of the engine ladder, from GET /quantize/formats */
+export interface ApiQuantizeFormat {
+	name: string;
+	bpw: number;
+	id: number;
+}
+
+/** Response from GET /quantize/formats */
+export interface ApiQuantizeFormatsResponse {
+	formats: ApiQuantizeFormat[];
+	count: number;
+}
+
+/** Response from POST /quantize: where the quantized .quant file was written */
+export interface ApiQuantizeResponse {
+	success: boolean;
+	input: string;
+	output: string;
+	format: string;
+	bpw: number;
+	tensors: number;
+	blocks: number;
+	weights: number;
+	output_bytes: number;
+}
+
 export interface ApiChatCompletionRequest {
 	messages: Array<{
 		role: ChatRole;
@@ -526,7 +552,7 @@ export interface ApiModelsUnloadResponse {
 /**
  * Entry returned by POST /v1/streams/lookup. The client passes the conv ids it owns in the body
  * and the server returns one entry per matching live or recently completed background streaming
- * session, keyed by conversation_id. Transformers Chat uses this at mount and on visibilitychange to
+ * session, keyed by conversation_id. Transformers UI uses this at mount and on visibilitychange to
  * populate sidebar spinners and to reattach to an ongoing inference for the active conversation.
  * The server never lists ids the client did not ask about, so foreign random UUIDs stay private.
  */

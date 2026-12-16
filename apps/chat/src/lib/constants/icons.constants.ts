@@ -15,6 +15,7 @@ import ImageIcon from '@lucide/svelte/icons/image';
 import LoadingIcon from '@lucide/svelte/icons/loader-2';
 import ModelIcon from '@lucide/svelte/icons/package';
 import PauseDownloadIcon from '@lucide/svelte/icons/pause';
+import QuantizeIcon from '@lucide/svelte/icons/scale';
 import ResumeDownloadIcon from '@lucide/svelte/icons/play';
 import LoadIcon from '@lucide/svelte/icons/power';
 import RetryIcon from '@lucide/svelte/icons/rotate-cw';
@@ -45,6 +46,9 @@ export const DEFAULT_FILE_ICON = FileIcon;
 
 /** The mark for a model, wherever one is listed. */
 export const MODEL_ICON = ModelIcon;
+
+/** The mark for quantization: a model file re-encoded to another format. */
+export const QUANTIZE_ICON = QuantizeIcon;
 
 /** Sharing something out of the app: every share action, button and dialog uses this one icon. */
 export const SHARE_ICON = ShareIcon;

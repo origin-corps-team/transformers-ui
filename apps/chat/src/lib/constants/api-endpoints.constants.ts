@@ -58,3 +58,10 @@ export const STREAM_QUERY_PARAMS = {
 
 /** CORS proxy endpoint path */
 export const CORS_PROXY_ENDPOINT = '/cors-proxy';
+
+// quantize: POST re-quantizes a server-local .quant file into a target
+// format; GET formats lists the engine's live format ladder
+export const API_QUANTIZE = {
+	FORMATS: '/quantize/formats',
+	QUANTIZE: '/quantize'
+};

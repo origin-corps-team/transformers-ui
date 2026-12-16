@@ -20,6 +20,8 @@ export const ROUTES = {
 	CHAT: '/(chat)/chat/[id]',
 	/** Models manager. */
 	MODELS: '/models',
+	/** Quantize: re-encode a model file into another format of the engine's ladder. */
+	QUANTIZE: '/quantize',
 	/** Search — mobile-only full-page conversation search. */
 	SEARCH: '/search',
 	/** Settings - a page on a phone, a dialog elsewhere. */

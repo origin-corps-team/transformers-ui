@@ -29,15 +29,17 @@
 
 	let { class: className, items = SIDEBAR_ACTIONS_ITEMS, onAction, onNavigate }: Props = $props();
 
-	// the models manager stays desktop-only: a phone picks its models in the selector; a phone
-	// reaches search from the round key at the top of the sidebar instead. Models and Settings wait
-	// behind their settings
+	// the models manager and the quantize page stay desktop-only: a phone picks its models in the
+	// selector; a phone reaches search from the round key at the top of the sidebar instead. Models
+	// and Settings wait behind their settings
 	const actions = $derived(
 		items.filter(
 			(item) =>
 				uiStore.isSidebarActionShown(item.action) &&
 				(!deviceStore.isMobile ||
-					(item.action !== SidebarAction.MANAGE_MODELS && item.action !== SidebarAction.SEARCH))
+					(item.action !== SidebarAction.MANAGE_MODELS &&
+						item.action !== SidebarAction.QUANTIZE &&
+						item.action !== SidebarAction.SEARCH))
 		)
 	);
 	let initialized = $state(false);

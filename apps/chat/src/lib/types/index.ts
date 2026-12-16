@@ -32,6 +32,9 @@ export type {
 	ApiModelsLoadResponse,
 	ApiModelsListResponse,
 	ApiModelsUnloadResponse,
+	ApiQuantizeFormat,
+	ApiQuantizeFormatsResponse,
+	ApiQuantizeResponse,
 	AudioInputFormat,
 	ApiStreamSession
 } from './api';

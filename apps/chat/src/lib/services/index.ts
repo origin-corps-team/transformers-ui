@@ -190,6 +190,16 @@ export { HuggingFaceService } from './huggingface.service';
 export { PropsService } from './props.service';
 
 /**
+ * **QuantizeService** - Stateless quantization API layer
+ *
+ * Wraps the engine's quantize routes: GET /quantize/formats lists the live
+ * format ladder and POST /quantize re-quantizes a server-local `.quant` file.
+ *
+ * @see quantize page in routes/quantize
+ */
+export { QuantizeService } from './quantize.service';
+
+/**
  * **ParameterSyncService** - Server defaults and user settings synchronization
  *
  * Manages the complex logic of merging server-provided default parameters with

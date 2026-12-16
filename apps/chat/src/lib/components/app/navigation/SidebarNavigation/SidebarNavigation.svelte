@@ -577,6 +577,10 @@
 				openDialog(() => uiStore.openModelsManager());
 
 				break;
+			case SidebarAction.QUANTIZE:
+				navigateBehind(() => goto(resolve(ROUTES.QUANTIZE)));
+
+				break;
 			// a dialog on a desktop or tablet; on a phone, a sheet
 			case SidebarAction.SETTINGS:
 				openSettingsAt(null);
