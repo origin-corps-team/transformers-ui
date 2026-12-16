@@ -227,11 +227,7 @@
 		background: rgb(246 246 246 / 0.9);
 		color: var(--primary);
 		font:
-			400 13px / 1.25 -apple-system,
-			BlinkMacSystemFont,
-			'SF Pro Text',
-			system-ui,
-			sans-serif;
+			400 13px / 1.25 var(--font-sans);
 		box-shadow:
 			0 10px 30px rgb(0 0 0 / 0.18),
 			0 0 0 0.5px rgb(0 0 0 / 0.06);
@@ -422,11 +418,7 @@
 		box-sizing: border-box;
 		color: var(--secondary);
 		font:
-			500 9px / 1 -apple-system,
-			BlinkMacSystemFont,
-			'SF Pro Text',
-			system-ui,
-			sans-serif;
+			500 9px / 1 var(--font-sans);
 		font-style: normal;
 		letter-spacing: 0.01em;
 	}

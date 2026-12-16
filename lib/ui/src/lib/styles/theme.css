@@ -52,14 +52,15 @@
 :root {
 	--radius: 0.625rem;
 	--font-mono:
-		'Transformers Mono', ui-monospace, SFMono-Regular, 'SF Mono', Monaco, 'Cascadia Code', 'Roboto Mono',
-		Consolas, 'Liberation Mono', Menlo, monospace;
+		'OriginMono', ui-monospace, SFMono-Regular, 'SF Mono', Monaco, 'Cascadia Code', 'Roboto Mono', Consolas,
+		'Liberation Mono', Menlo, monospace;
+	--font-serif: 'OriginSerif', ui-serif, Georgia, 'Times New Roman', serif;
 }
 
 @theme inline {
-	/* the sans everywhere, headings included (their size sets the optical size): Transformers Sans, then the system stack
+	/* the sans everywhere, headings included (their size sets the optical size): OriginSans, then the system stack
 	   while it loads or if it can't */
-	--font-sans: 'Transformers Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+	--font-sans: 'OriginSans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
 	/* corners: one scale, every step computed from --radius: 6, 8, 10, 14, 16, 24 and 32px. md for controls, fields
 	   and badges, lg for menus and dialogs, xl for cards, 2xl for the sidebar and bubbles, 3xl for the chat form and
 	   4xl for it on a phone */

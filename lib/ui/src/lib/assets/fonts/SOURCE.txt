@@ -1,0 +1,1 @@
+OriginSans / OriginSerif / OriginMono variable fonts (woff2-original). Source: operator archive D:/_archive/assets/OriginFonts/woff2-original/ (no license file was present in the source folder at copy time; upstream OFL.txt kept alongside for the previous font family).

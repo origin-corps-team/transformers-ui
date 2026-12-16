@@ -327,10 +327,7 @@
 		height: 12.5px;
 		border-radius: 2.5px;
 		font:
-			700 10px / 1 'Segoe UI Variable Text',
-			'Segoe UI',
-			system-ui,
-			sans-serif;
+			700 10px / 1 var(--font-sans);
 	}
 	.fit.maybe {
 		background: #fe9a00;
@@ -354,10 +351,7 @@
 		background: #242422;
 		color: #fff;
 		font:
-			400 12.5px / 1.3 'Segoe UI Variable Text',
-			'Segoe UI',
-			system-ui,
-			sans-serif;
+			400 12.5px / 1.3 var(--font-sans);
 		box-shadow: 0 16px 40px rgb(0 0 0 / 0.4);
 	}
 	.only-card {

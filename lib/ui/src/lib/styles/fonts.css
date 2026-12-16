@@ -1,22 +1,47 @@
-/* Transformers Sans, the sans of the Transformers type family (OFL, see assets/fonts/OFL.txt): one variable font for every
-   weight from 400 to 700 and every optical size from 10 to 36. The browser sets the optical size from font-size
-   (font-optical-sizing: auto), so 16px text is spaced and kerned for interfaces, 36px and up tight for headlines
-   and text under 16px looser, with a blend in between. Its line box is centred on the cap height, so labels sit in
-   the middle of buttons and chips. */
+/* OriginSans, the sans of the Origin type family: one variable font for every weight
+   from 300 to 800 and every optical size from 16 to 48. The browser sets the optical
+   size from font-size (font-optical-sizing: auto), so 16px text is spaced and kerned
+   for interfaces and larger sizes tighten for headlines. Roman and italic faces. */
 @font-face {
-	font-family: 'Transformers Sans';
-	src: url('../assets/fonts/TransformersSans.woff2') format('woff2');
-	font-weight: 400 700;
+	font-family: 'OriginSans';
+	src: url('../assets/fonts/OriginSans-Romans.woff2') format('woff2');
+	font-weight: 300 800;
 	font-style: normal;
 	font-display: swap;
 }
 
-/* Transformers Mono, the family's monospace (OFL, same file), for code, commands and numbers in columns: every character in
-   one 600-unit cell, its coding ligatures included, from 400 to 700. */
 @font-face {
-	font-family: 'Transformers Mono';
-	src: url('../assets/fonts/TransformersMono.woff2') format('woff2');
-	font-weight: 400 700;
+	font-family: 'OriginSans';
+	src: url('../assets/fonts/OriginSans-Italics.woff2') format('woff2');
+	font-weight: 300 800;
+	font-style: italic;
+	font-display: swap;
+}
+
+/* OriginSerif, the serif of the Origin type family: one variable font for every weight
+   from 300 to 800 and every optical size from 16 to 48. Roman and italic faces. */
+@font-face {
+	font-family: 'OriginSerif';
+	src: url('../assets/fonts/OriginSerif-Romans.woff2') format('woff2');
+	font-weight: 300 800;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'OriginSerif';
+	src: url('../assets/fonts/OriginSerif-Italics.woff2') format('woff2');
+	font-weight: 300 800;
+	font-style: italic;
+	font-display: swap;
+}
+
+/* OriginMono, the family's monospace, for code, commands and numbers in columns:
+   one variable font from 300 to 800. */
+@font-face {
+	font-family: 'OriginMono';
+	src: url('../assets/fonts/OriginMono.woff2') format('woff2');
+	font-weight: 300 800;
 	font-style: normal;
 	font-display: swap;
 }
